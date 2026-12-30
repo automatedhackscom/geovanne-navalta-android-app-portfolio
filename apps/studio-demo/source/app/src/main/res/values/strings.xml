@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Geo Studio Demo</string>
+    <string name="eyebrow">NATIVE ANDROID / V1.0</string>
+    <string name="headline">Geo Studio Demo</string>
+    <string name="description">Built directly in Android Studio from a ZIP source project.</string>
+    <string name="counter_label">LOCAL TEST COUNTER</string>
+    <string name="count_format">%1$d</string>
+    <string name="test">Test application</string>
+    <string name="reset">Reset counter</string>
+    <string name="status_ready">Ready. Tap the test button.</string>
+    <string name="status_success">Success! Native app is working.</string>
+    <string name="footer">Java + Android SDK • Offline demo</string>
+</resources>

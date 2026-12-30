@@ -1,0 +1,18 @@
+{
+  "id": "faceguard-cam",
+  "title": "FaceGuard Cam",
+  "version": "1.0.0",
+  "scope": "Face-overlay drawing; automatic recording and storage implementation excluded.",
+  "files": [
+    {
+      "path": "source/app/src/main/java/com/geo/facecam/FaceOverlayView.java",
+      "sha256": "a10f0a5a562d77af50429a794e6844089d1699b96482c02a45bfa1d0bc5ec3cc",
+      "bytes": 6662
+    },
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "be15c9262133b844cef610172e747665afba3755a3ad1eb803131f2b778b6e33",
+      "bytes": 511
+    }
+  ]
+}

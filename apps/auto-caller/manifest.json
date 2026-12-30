@@ -1,0 +1,13 @@
+{
+  "id": "auto-caller",
+  "title": "Geo Auto Caller",
+  "version": "1.3.0",
+  "scope": "Presentation style samples only; automated dialing, contact access and recipient lists excluded.",
+  "files": [
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "c0544535460f0d52073985434f281e74177d2f7a9f1f6108e3eb41a6d9b165ce",
+      "bytes": 789
+    }
+  ]
+}

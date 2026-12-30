@@ -1,0 +1,18 @@
+{
+  "id": "wifi-hotspot-manager",
+  "title": "Geo WiFi Hotspot Manager",
+  "version": "1.0.0",
+  "scope": "Home-screen widget presentation; sharing server, privileged controls and credentials excluded.",
+  "files": [
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "2eedb103086f3862415204432ae9df771cef94e3da8dffbd715125e0b5fa6c06",
+      "bytes": 499
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/hotspotmanager/HotspotWidget.java",
+      "sha256": "45e29f9c73e7ecda0efada2fcad8ce122f51d5e93e0eea164abaed4768ed006e",
+      "bytes": 498
+    }
+  ]
+}

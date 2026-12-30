@@ -1,0 +1,38 @@
+{
+  "id": "neon-blocks",
+  "title": "Geo Neon Blocks",
+  "version": "1.0.0",
+  "scope": "Original offline falling-block puzzle; audio and other binary assets omitted.",
+  "files": [
+    {
+      "path": "source/app/src/main/java/com/geo/neonblocks/Engine.java",
+      "sha256": "0266aa218b497653cff694f15df6301d08742798b0403c7ede6fb3ef7f72d816",
+      "bytes": 4012
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/neonblocks/GameView.java",
+      "sha256": "35b65e4e3575f32cd77c4c62fb22c81ee96f8810eeef6bbd257aad661b52fdab",
+      "bytes": 19565
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/neonblocks/MainActivity.java",
+      "sha256": "a9191f600094e876e5bc93a76b7f5a792b8541432252512b2d69e7d5793e959b",
+      "bytes": 1290
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/neonblocks/Sounds.java",
+      "sha256": "58a3db1ff82e094ef56baa45f3238739d6b3a9789509de8110e07badb193f311",
+      "bytes": 1150
+    },
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "fa7c178cd673dde178fadccbdb9e96e5b7e75d7cf53777e5788059d7956cb6a6",
+      "bytes": 519
+    },
+    {
+      "path": "source/tests/EngineTest.java",
+      "sha256": "c2152cbd1c5ba66695669e47d6702f72c89dc4df1530d9f92b55414cf6cf323f",
+      "bytes": 2678
+    }
+  ]
+}

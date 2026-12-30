@@ -1,0 +1,23 @@
+{
+  "id": "geoflow",
+  "title": "GeoFlow",
+  "version": "2.0.4",
+  "scope": "Generic edit-history and position model; accessibility, automated replies and social automation excluded.",
+  "files": [
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "816d34c800278aa8ad86b379c3ff75b59ffa7fa429abe32e9523072d58f0ceaf",
+      "bytes": 640
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/geoflow/EditHistory.java",
+      "sha256": "62d60a3a3342278532d28b680f7b52b7cc5bc3e6952067138447d9ff9dc40d0f",
+      "bytes": 872
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/geoflow/RunCursor.java",
+      "sha256": "0d9a10ee46d24628b78d8e934fcbd27a31c5c7c91602fb08d47d6f8dd4a25d77",
+      "bytes": 968
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "camera-recorder",
+  "title": "Geo Camera Recorder",
+  "version": "1.2.2",
+  "scope": "Pure zoom and screen-dimension calculations; recording and capture services excluded.",
+  "files": [
+    {
+      "path": "source/app/src/main/java/com/geo/camerarecorder/ScreenSize.java",
+      "sha256": "92e170a77719f5360ec43d4546c0015cbf3e4c1ad2de8299aea8d937fa46caab",
+      "bytes": 474
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/camerarecorder/ZoomMath.java",
+      "sha256": "e37d5c87bd079d7bdcab3e48f84d29e018e7400d77b72af52edee4c3db2fa732",
+      "bytes": 2480
+    },
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "bc392620bafc6c6d27cacd025268d19e6c75abc0aecd6cb0bcb7be4bdd2e0138",
+      "bytes": 405
+    },
+    {
+      "path": "source/tests/KeyframeTest.java",
+      "sha256": "f813b9f85fe1e11328eca486cf5f1f55efcf687144056c8b67557968f48146e7",
+      "bytes": 711
+    },
+    {
+      "path": "source/tests/ScreenSizeTest.java",
+      "sha256": "b933159fe7aa417002fcdebec0e3e4cdf401515e8ae6b037ed437c19e91e697e",
+      "bytes": 446
+    },
+    {
+      "path": "source/tests/ZoomMathTest.java",
+      "sha256": "0d818a78efce98049ab0a3ebdf760c75f1706f22dbb890ce31e9129247012547",
+      "bytes": 997
+    },
+    {
+      "path": "source/tests/ZoomPatternTest.java",
+      "sha256": "5ebb2e5675ada10647a1ea2769359c9780afcadf3780cde13c06ae9703b10755",
+      "bytes": 747
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "geogps",
+  "title": "Geo GPS",
+  "version": "1.3.0",
+  "scope": "Documentation only; location tracking, authentication and private endpoint integration excluded.",
+  "files": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "remote-control",
+  "title": "Geo Remote Control",
+  "version": "1.2.5",
+  "scope": "Viewport geometry only; remote access, networking and control services excluded.",
+  "files": [
+    {
+      "path": "source/tests/ViewportTest.java",
+      "sha256": "af69533d559106f0a24629c6837e1a1cdaea8bb1f5a42d971aa19bf89f903cb1",
+      "bytes": 1313
+    },
+    {
+      "path": "source/app/src/main/res/values/styles.xml",
+      "sha256": "d187c55642ab4496905a27721ddcc8390c0f9a44c9c2017dfe61d5326efe1c8a",
+      "bytes": 499
+    },
+    {
+      "path": "source/app/src/main/java/com/geo/remotecontrol/Viewport.java",
+      "sha256": "aebb07b2e7f3e7e4a83eb9e554ff95347378e7121b6bc9ab7ee01dd86c70a466",
+      "bytes": 1170
+    }
+  ]
+}

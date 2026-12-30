@@ -1,0 +1,49 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?attr/colorSurface"
+    android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingBottom="6dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingVertical="5dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Geo Smart Text Scanner" android:textStyle="bold" android:textSize="20sp" android:textColor="?attr/colorOnSurface"/>
+            <TextView android:id="@+id/session" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="11sp" android:ellipsize="end" android:maxLines="1" android:textColor="?attr/colorOnSurfaceVariant"/>
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/settings" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Settings"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="#101B23">
+        <androidx.camera.view.PreviewView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="match_parent" app:scaleType="fitCenter" app:implementationMode="compatible"/>
+        <com.geo.smarttextscanner.ScanOverlay android:id="@+id/overlay" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </FrameLayout>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="28dp" android:paddingVertical="4dp" android:textSize="12sp" android:ellipsize="end" android:maxLines="2" android:textColor="?attr/colorOnSurfaceVariant" android:text="Preparing scanner"/>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:fillViewport="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/pause" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Pause" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/capture" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Capture" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/torch" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Light" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/area" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Area" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/camera_switch" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Flip" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/exposure" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Exposure"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Recognized text" android:textStyle="bold" android:textColor="?attr/colorOnSurface"/>
+        <TextView android:id="@+id/count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+    </LinearLayout>
+    <EditText android:id="@+id/text" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.05" android:gravity="top|start" android:padding="12dp" android:inputType="textMultiLine|textCapSentences" android:hint="Scan, import or type text here" android:background="?attr/colorSurfaceContainer" android:scrollbars="vertical" android:textSize="16sp" android:saveEnabled="false"/>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:fillViewport="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/undo" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Undo"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/redo" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Redo"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/tools" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Editor tools"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/import_images" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Import images"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:fillViewport="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/fresh" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="New" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/history" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="History" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/export" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Export" android:layout_marginEnd="4dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/share" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Share"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>
