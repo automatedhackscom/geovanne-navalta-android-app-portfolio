@@ -1,7 +1,5 @@
-# Geo Dynamic UI — v1.0.1
+# Geo Dynamic UI 1.0.1
+Open this folder in Android Studio, sync Gradle (JDK 17, Android SDK 35), then Run on Samsung A16 5G via USB debugging. Choose Set as default Home and approve Android prompt. Activate animated wallpaper and confirm system preview. Android manages the launcher and wallpaper after reboot; no boot receiver or persistent background service needed. To restore Samsung UI, Settings > Apps > Choose default apps > Home app > One UI Home. Wallpaper can be restored separately. Animations stop when launcher/wallpaper is not visible. No root, overlay, accessibility or network permission. System notification shade, lock screen and other apps are not redesigned. Source project only; not compiled or device tested. Gradle sync requires internet; use Android Studio Gradle distribution (Gradle 8.9) if prompted.
 
-Developer: **Geovanne Navalta** · https://geovannenavalta.com/
 
-Native launcher and animated wallpaper code; image assets excluded.
-
-Preserved files: 3. Original source bytes are unchanged. This is a curated portfolio sample, not a certified installable Android project. No APK, signing keys, personal data, private integrations or unverified binary assets are included. Android SDK/device tests were not available. See the collection validation report.
+Visual assets: adaptive and round icons, Android 13+ monochrome themed icon (launcher support required), five legacy density variants, wallpaper picker thumbnail and 512px branding artwork. Existing Java sources unchanged.

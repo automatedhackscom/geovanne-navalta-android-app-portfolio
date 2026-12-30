@@ -1,0 +1,6 @@
+[
+  {"action":"goto","url":"https://example.com"},
+  {"action":"waitForSelector","selector":"h1"},
+  {"action":"textContent","selector":"h1"},
+  {"action":"screenshot"}
+]

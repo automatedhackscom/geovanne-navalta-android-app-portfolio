@@ -1,0 +1,226 @@
+{
+  "id": "remote-control",
+  "title": "Geo Remote Control",
+  "version": "1.2.5",
+  "original_archive": "Geo_Remote_Control_Android_Studio_v1.2.5_Multi_App_Session.zip",
+  "file_count": 43,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "3256e6a4bacbb04787b346d74b418734b03246092a15703cf2acd926c4b00e90",
+      "bytes": 340
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046",
+      "bytes": 43583
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "90fb637870cd2842608681c00556868fca52c442fdd4cb6fea4e83ba47e4b6bf",
+      "bytes": 66
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "203b5b2f6015f5e5908a34cd84744bdfad555a4b8f652429327b51458819947b",
+      "bytes": 3631
+    },
+    {
+      "path": "tests/ViewportTest.java",
+      "sha256": "af69533d559106f0a24629c6837e1a1cdaea8bb1f5a42d971aa19bf89f903cb1",
+      "bytes": 1313
+    },
+    {
+      "path": "tests/TEST_RESULTS.txt",
+      "sha256": "b5eb1f5ef3bb03f026ae2c55d4dbdf3ff352a3fd084f5441c5a38aed16ff9b5e",
+      "bytes": 1340
+    },
+    {
+      "path": "tests/ProtocolTest.java",
+      "sha256": "0c066e591b2e223cf63ff4e193d979bcf88559303685f9021f3feadeffd38758",
+      "bytes": 12413
+    },
+    {
+      "path": "tests/run-tests.sh",
+      "sha256": "4d9435e8155ce6f7b314291e18c7fde74fcb926fc4256e3a0973a3b4db177078",
+      "bytes": 5226
+    },
+    {
+      "path": "tests/TlsTest.java",
+      "sha256": "0cc2085f5c0bbf89964a88b4b7de27cbf2d1927cc9cd1537e205652557e1bcd3",
+      "bytes": 5964
+    },
+    {
+      "path": "tests/ParseJava.java",
+      "sha256": "9487e46d6662e94318fe1e7219b261ccfe6f2a6ccb5e53d69b5c4487ec11fc09",
+      "bytes": 870
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "e6b436ff6a08da8b8c05e0e2fc1a7f40f41701bb506cd80fc2ddfd7b6e3b3b2b",
+      "bytes": 109
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "647b2e0163d7fbf142f1fbac226bb154e005f762634e0b1f1971dd8de4e50c42",
+      "bytes": 74
+    },
+    {
+      "path": "gradlew.bat",
+      "sha256": "9327bbcd9bd0458639d1d6725ef0b9875b48a55aea86d7defd5e7d4eacfe08cb",
+      "bytes": 265
+    },
+    {
+      "path": "tools/verify-apk.ps1",
+      "sha256": "76944b3dbe3ec9e226cf1d8668db36de905be39c35d3803ee56c0c0b4123e96b",
+      "bytes": 2952
+    },
+    {
+      "path": "gradlew",
+      "sha256": "68971d8bc69ba1c0b6eb4f6729f01566474570d8b884834ca08e74bfc085de76",
+      "bytes": 214
+    },
+    {
+      "path": "README.md",
+      "sha256": "ff39b6f81f5d6b88b0acda6f3d663033c5f84a158b4bc800142f5dba2ad808be",
+      "bytes": 13926
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "aa062b1f12e096868e33b5c01bdebff815db8b2b737c14ebbde091120fb40786",
+      "bytes": 277
+    },
+    {
+      "path": "TEST_PLAN.md",
+      "sha256": "805ab5d12cc9e881c93e35c6ad53c36eb88785b360a2aaf8ff1000ff2ba0d859",
+      "bytes": 4027
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "cce9c0e2f7e405dcee0ebb06a6c9df61f9c0875fc9fa5ead9378d04ae7895b72",
+      "bytes": 593
+    },
+    {
+      "path": "app/src/main/res/xml/control_service.xml",
+      "sha256": "5fa830182cfc9d2d1d9601f1a3594aef79191d0372d6e79f8864f540495ae1fa",
+      "bytes": 473
+    },
+    {
+      "path": "app/src/main/res/xml/pairing_paths.xml",
+      "sha256": "31610e8efd7be2d9f7452940ea498de34617a27013a1bc6d48a202681bb387a8",
+      "bytes": 142
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "d187c55642ab4496905a27721ddcc8390c0f9a44c9c2017dfe61d5326efe1c8a",
+      "bytes": 499
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "7e8dcb32ffa7d91bd1a02480512fee1e762346ec792f0612fea4aee754efb00a",
+      "bytes": 731
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_app.xml",
+      "sha256": "dc9f915fdcb94df5a90430365d0782c64479f00a704886a6ac29cc6adc204f8a",
+      "bytes": 771
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "678f0823d71b8b70a910836127738da37b4d085fe02503ba138fffdb81c72613",
+      "bytes": 2936
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/SessionIdentity.java",
+      "sha256": "deed00ff8c9b7dc161f7b1ba2b37c262ca02fa051f806d6097e3a991ba8e2202",
+      "bytes": 5427
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/ShareService.java",
+      "sha256": "feb80aab5a835b9b63783277c76a35670d9ad5f52d6df22a049171f260c21a9f",
+      "bytes": 33663
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/PairingQr.java",
+      "sha256": "80678bf783e5442c9d1bd6a0d61bc41aad251ec5b15ba71eb5bff166f80f2db9",
+      "bytes": 4106
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/History.java",
+      "sha256": "63e5c2b0d0608bff3dbc4ce43cae9839c76439b66c3d995c76183a7657386569",
+      "bytes": 958
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/PairingFileProvider.java",
+      "sha256": "ee4980001b0e4a9ed5fc27b4e45d7c997038fea4999472969820e089a7f4af6c",
+      "bytes": 200
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/Viewport.java",
+      "sha256": "aebb07b2e7f3e7e4a83eb9e554ff95347378e7121b6bc9ab7ee01dd86c70a466",
+      "bytes": 1170
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/RemoteCanvas.java",
+      "sha256": "4e173b3a640a8d9cb402489d3fa619a7e3fbbbff77da32744851efbb4f90081a",
+      "bytes": 8066
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/ConnectionDiagnostics.java",
+      "sha256": "9b8839cb3ae421dafbbe6c66285fcd797fd176cbe25ff93863fc7575f5acfd4d",
+      "bytes": 4427
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/PinnedTransport.java",
+      "sha256": "2440080cde77bfbf777eb007ca9c5db9ee7ec66b6a004e6b36384a0c1a23b932",
+      "bytes": 5211
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/NetworkSetup.java",
+      "sha256": "35ce52deced2a22f425e609953b30186939f07a33575ee33fff3eea725140eb0",
+      "bytes": 1488
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/ControlService.java",
+      "sha256": "cb1e248f5dc2c635794cc9850240ba660c193a4a475035e5d652370c880ffb56",
+      "bytes": 15179
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/SessionWindow.java",
+      "sha256": "fc1708d0bf39355604445036c0d857c81d85994e5eab8dce574ebcd93f1dd07d",
+      "bytes": 1171
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/MainActivity.java",
+      "sha256": "78022377869b5b280391ad2f5a793ab891f336734d7485d762295dab65a02e15",
+      "bytes": 57764
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/Tls.java",
+      "sha256": "3a2127b9db32b18159b88e36736dece6af5ce91ae0dd0c34ae4f0eae9130fb0b",
+      "bytes": 2879
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/Protocol.java",
+      "sha256": "2bb077498fa8e53c6cd6eac498df1f5ca33b307ce6e1e48350063d37180defaf",
+      "bytes": 13604
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/QrScanActivity.java",
+      "sha256": "388430bea45ac2b5f2e918d179b20337f234397d6f3227ce19b4942b2982e62e",
+      "bytes": 410
+    },
+    {
+      "path": "app/src/main/java/com/geo/remotecontrol/ViewerClient.java",
+      "sha256": "08f45fb7f76892d143451428dae335789bb8615a3ba588f25e4d21e1e52ee29d",
+      "bytes": 14759
+    },
+    {
+      "path": "PRIVACY.md",
+      "sha256": "4efa971ad955bf0b248b59b5f662476c82e9d159d8b6997f5d514a9b6adb0733",
+      "bytes": 3046
+    }
+  ]
+}

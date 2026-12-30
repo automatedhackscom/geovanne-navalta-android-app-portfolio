@@ -1,0 +1,151 @@
+{
+  "id": "dynamic-ui",
+  "title": "Geo Dynamic UI",
+  "version": "1.0.1",
+  "original_archive": "GeoDynamicUI_Samsung_A16_5G_v1.0.1.zip",
+  "file_count": 28,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "settings.gradle",
+      "sha256": "98c7ea14256b207de3a925594b5f9b966fb3dcc0181d04de458827450498dfdd",
+      "bytes": 273
+    },
+    {
+      "path": "README.md",
+      "sha256": "81b4c8e00a44d34c8f793ab721d69f5c42a3943931993830ffbffea3a8944537",
+      "bytes": 1052
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "bytes": 69
+    },
+    {
+      "path": "branding/app_icon_512.png",
+      "sha256": "86882becbe77710d2015dfb9c0f47a1dac75ccb0bdfc35b69cd81a8ec5b0eecf",
+      "bytes": 51727
+    },
+    {
+      "path": "branding/wallpaper_preview.png",
+      "sha256": "426deb651e90789a091bb70b0d8c726d58f72124b25aade00e1f94fa16ca479f",
+      "bytes": 70668
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "093555325fd421e7e920529862d222f5bfdf33b6e61e8ee3657b22b3ecdff4bc",
+      "bytes": 320
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "9120a7129bec685e0314e5f42263fa93c0b025841837362b7b62cfa89821ae3c",
+      "bytes": 1165
+    },
+    {
+      "path": "app/src/main/java/com/geo/dynamicui/Wallpaper.java",
+      "sha256": "835b99753e5ccfb4028de4c5d396548f0fd2d1afb942641dee264f69b49e13a0",
+      "bytes": 1652
+    },
+    {
+      "path": "app/src/main/java/com/geo/dynamicui/Home.java",
+      "sha256": "35b34779c103cf259f9b242befbc50216fce788f0c668b54417024beb78fa04c",
+      "bytes": 5370
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "sha256": "f589ec2214071d9c4a0bf901db05eb9a75060e69d61475be5fa89601c8347a21",
+      "bytes": 5721
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "2116a41ccc958ab511f92ce4902e8b8835089fd3d0b8a34706b37dfc5b7fe185",
+      "bytes": 5260
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "sha256": "258b5ba46c8b8b86a5494a56ee2a8cac0bd447a648fc8a582808518c922f8d6c",
+      "bytes": 18805
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "f6fc957556031fe1eb062af3e02769a065967914bd15ae51eebdb7f2eeddfd59",
+      "bytes": 18235
+    },
+    {
+      "path": "app/src/main/res/values/branding.xml",
+      "sha256": "e0b560b4814fd6d3de5dc1e2f3281ddeb0b2431a9e72bb40b698f5156bb5185f",
+      "bytes": 229
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "161087546bccaa72ad51b5ff41c9e6d21a46e498353a673a0b625d13091f849c",
+      "bytes": 211
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "161087546bccaa72ad51b5ff41c9e6d21a46e498353a673a0b625d13091f849c",
+      "bytes": 211
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "sha256": "8d9570ec19f81c960d742c82097dff1fd84bda039aaab9a80b3e10ae54453137",
+      "bytes": 273
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml",
+      "sha256": "8d9570ec19f81c960d742c82097dff1fd84bda039aaab9a80b3e10ae54453137",
+      "bytes": 273
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "sha256": "4c7479610542825eb8813fd836456ec64aa81e7f6e8af66b985e2d8f16c30318",
+      "bytes": 13443
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "a5028b3745b051df21192990f588d6621397086220fe953e32f1fcda32ca4314",
+      "bytes": 12716
+    },
+    {
+      "path": "app/src/main/res/drawable/geo_icon_foreground.xml",
+      "sha256": "81f9c9a6ddb93435c04ee9515f74e24cd20a6a015146b1a1e6625e6968f5da2c",
+      "bytes": 430
+    },
+    {
+      "path": "app/src/main/res/drawable/geo_icon_monochrome.xml",
+      "sha256": "6ab7cfc4b490a6537b4cdf4b5ad012a2ab92c41358493889d078f5af5f24a935",
+      "bytes": 349
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/geo_wallpaper_preview.png",
+      "sha256": "426deb651e90789a091bb70b0d8c726d58f72124b25aade00e1f94fa16ca479f",
+      "bytes": 70668
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "sha256": "d7161e2190bde37aaa7a66dbef1f652f7e96c28eca05b6c9a02eb4b78e073611",
+      "bytes": 3468
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "755eb26e0a15e80357d39032854c81315ad561e47bf5c5187a27cd5b72a34459",
+      "bytes": 3195
+    },
+    {
+      "path": "app/src/main/res/xml/wallpaper.xml",
+      "sha256": "36c0c223d6da5643eaeed6c6e26f9f115c9c333bebaaea9a8424ba42e2d79d8c",
+      "bytes": 175
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "sha256": "10e0ac459a6d4b0897f6e46f90955c438111206cb397a39b25df2d098ddc01ec",
+      "bytes": 8068
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "2d4491c134ff49611533ed7a2211b5d0442827239cfe2a9ddf31bd3e14661efe",
+      "bytes": 7538
+    }
+  ]
+}

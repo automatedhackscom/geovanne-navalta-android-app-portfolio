@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Geo Remote Control</string>
+    <string name="accessibility_label">Geo Remote Control · attended input</string>
+    <string name="accessibility_description">For a locally approved Geo Remote Control session only. Uses foreground application identity and performs individual taps or swipes inside apps approved locally by the host. Optional text editing on Android 13 or newer requires separate host authorization and an ordinary focused text field. No UI tree or surrounding text is read. Never enables itself or operates without an active approved session.</string>
+    <string name="accessibility_summary">Optional attended input · requires separate local approval</string>
+</resources>

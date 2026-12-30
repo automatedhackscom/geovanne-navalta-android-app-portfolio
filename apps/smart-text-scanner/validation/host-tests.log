@@ -1,0 +1,51 @@
+warning: [options] system modules path not set in conjunction with -source 17
+PASS: parsed all 13 Android and JUnit Java sources (syntax only)
+warning: [options] system modules path not set in conjunction with -source 17
+1 warning
+PASS: Original overlap regression
+PASS: Original duplicate regression
+PASS: Manual/no-history capture
+PASS: Exact similarity
+PASS: Fuzzy similarity
+PASS: Empty frame similarity
+PASS: Long exact duplicate
+PASS: Long different tail not falsely equal
+PASS: Scroll overlap
+PASS: Scroll distant repeated text kept
+PASS: Scroll exact frame duplicate
+PASS: Scroll trailing blank handled
+PASS: Fixed 500 ms original default
+PASS: Adaptive interval responds to latency
+PASS: Battery interval expands
+PASS: Battery cadence upper bound
+PASS: Cleanup punctuation
+PASS: Cleanup preserves newlines
+PASS: Paragraph hyphen stitching
+PASS: Paragraph list retained
+PASS: Word count whitespace
+PASS: Unicode code point count
+PASS: Empty words
+PASS: Literal replace
+PASS: Empty replace no-op
+PASS: Safe folder traversal
+PASS: Undo last edit
+PASS: Undo second edit
+PASS: Redo last
+PASS: New edit clears redo
+PASS: New session clears undo
+PASS: Undo capacity bounded
+PASS: JSON quote escaping
+PASS: CSV quote escaping
+PASS: CSV formula neutralized
+PASS: CSV preserves multiline
+PASS: XML escapes content
+PASS: DOCX content types
+PASS: DOCX relationships
+PASS: DOCX escaped Unicode text
+PASS: Synthetic bright-page detection
+PASS: Detected top left within expected bounds
+PASS: Low contrast returns no document
+PASS: Reject crossed quadrilateral
+PASS: Reject offscreen corners
+PASS: Accept convex document corners
+TOTAL: 46 pure-JVM assertions passed

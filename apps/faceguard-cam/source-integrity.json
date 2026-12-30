@@ -1,0 +1,116 @@
+{
+  "id": "faceguard-cam",
+  "title": "FaceGuard Cam",
+  "version": "1.0.0",
+  "original_archive": "FaceGuardCam_v1.0.0.zip",
+  "file_count": 21,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0712fcfd50b9576403960447a8f14ddc57c200f93a4dd17a52f5294998535adb",
+      "bytes": 2951
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "527498c858a33c1fc38673a3fb78a17ad670fe58ccf86d17bbe0e9c1a1e3fd9c",
+      "bytes": 1022
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "4a116691af3ec5c8a49e9e50bab3538dde80d0b0cca5302c3aec05faa5e1bced",
+      "bytes": 1230
+    },
+    {
+      "path": "app/src/main/java/com/geo/facecam/FaceOverlayView.java",
+      "sha256": "a10f0a5a562d77af50429a794e6844089d1699b96482c02a45bfa1d0bc5ec3cc",
+      "bytes": 6662
+    },
+    {
+      "path": "app/src/main/java/com/geo/facecam/MainActivity.java",
+      "sha256": "b9f69cd1dcbb0c81ac935b10db96e34f0d279996168c8990b9a813cea2202959",
+      "bytes": 46453
+    },
+    {
+      "path": "app/src/main/java/com/geo/facecam/Prefs.java",
+      "sha256": "d31643c151cacf274016249b691545ab590d46ebd75bb0ac7eb4cf920eec9222",
+      "bytes": 2223
+    },
+    {
+      "path": "app/src/main/java/com/geo/facecam/RecordingStore.java",
+      "sha256": "24cd129880674f3b422a062e72e1c6cb4eaf6d1d70db3602b95b73d3411d61ac",
+      "bytes": 4393
+    },
+    {
+      "path": "app/src/main/java/com/geo/facecam/TriggerLogic.java",
+      "sha256": "25cdfa00c08080f75a525162f7895e980af76e91e375ef5a004dbfe035a366e4",
+      "bytes": 4557
+    },
+    {
+      "path": "app/src/main/res/drawable/icon_bg.xml",
+      "sha256": "3ecb1179b0ae64680f448a8434dafecd2fe7fb709b69b143b5b97db3a0ad0066",
+      "bytes": 376
+    },
+    {
+      "path": "app/src/main/res/drawable/icon_fg.xml",
+      "sha256": "2927cb127d512f2f9405b3afc7778ce729e6709055727022c542593cae4f8a5d",
+      "bytes": 951
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "e32580227d18d10419d853b4089d7140a7793391522b514f75aabd7489af5498",
+      "bytes": 204
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "e32580227d18d10419d853b4089d7140a7793391522b514f75aabd7489af5498",
+      "bytes": 204
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "sha256": "4eb794ab7e762157631b0165079c53ee7de2235d858c0721c43858139514c6ec",
+      "bytes": 260
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml",
+      "sha256": "4eb794ab7e762157631b0165079c53ee7de2235d858c0721c43858139514c6ec",
+      "bytes": 260
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "be15c9262133b844cef610172e747665afba3755a3ad1eb803131f2b778b6e33",
+      "bytes": 511
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "c3c0cf04da0fc239f391c774554d97d890018ab6e37e87cc62f6070d0c8c9909",
+      "bytes": 73
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+      "bytes": 76
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "b33f9c7e0f22384bed12316ada7649ce63bd137c9b8dddc68c5ce22d5cb8dcdb",
+      "bytes": 329
+    },
+    {
+      "path": "tests/SourceCheck.java",
+      "sha256": "762d7c7bc119939523d94976cf54b1a6dd84fb7e607e821ca08a81f0f6677723",
+      "bytes": 2469
+    },
+    {
+      "path": "tests/TriggerLogicTest.java",
+      "sha256": "1b2ddaa073474d76b27633aa7a9abc045c357321b443c1886774e57dcdb8b1ab",
+      "bytes": 2949
+    },
+    {
+      "path": "tests/run-tests.sh",
+      "sha256": "4b351e026fb73c9dbfe2cc229e1c9596a5afbd22ecb9fc3c59bacbbbbd4d2b26",
+      "bytes": 78
+    }
+  ]
+}

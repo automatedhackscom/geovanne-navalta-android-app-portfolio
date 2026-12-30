@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Geo Hotspot Receiver</title>
+<style>
+*{box-sizing:border-box}body{background:#09121f;color:#e9f5ff;font:16px system-ui;margin:0 auto;max-width:640px;padding:22px}h1{font-size:27px;letter-spacing:-1px}small{color:#93aabb}section,article{padding:18px;border:1px solid #294259;border-radius:18px;background:#112235;margin:14px 0}input,textarea,button{font:inherit;border-radius:12px;padding:12px;margin:6px 0;width:100%;border:1px solid #35536c;color:#efffff;background:#152d40}button{background:#4ce3a4;color:#09231b;font-weight:bold;cursor:pointer}button.secondary{background:#203a52;color:#e6f4ff}strong{display:block;font-size:18px}p{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#6fd9ff}.badge{color:#4ce3a4}
+</style><body><h1>Geo Hotspot <span class="badge">●</span></h1><small>Private local receiver • keep this page open. HTTP is not end-to-end encrypted.</small>
+<section id="pairing"><h2>Join network messages</h2><input id="name" placeholder="Device name" maxlength="80"><input id="code" type="password" placeholder="Pairing code"><button id="join">Pair device</button></section>
+<section id="active" hidden><strong id="status">Connected</strong><textarea id="reply" placeholder="Reply to administrator"></textarea><button id="send">Send reply</button><button id="leave" class="secondary">Forget pairing</button></section><div id="messages"></div><p id="error" role="status"></p>
+<script>
+const $=id=>document.getElementById(id);let auth=null,busy=false;const seen=new Set();let inbox=[];
+try{auth=JSON.parse(sessionStorage.getItem('geoAuth')||'null');inbox=JSON.parse(sessionStorage.getItem('geoInbox')||'[]')}catch(e){}
+function show(){ $('pairing').hidden=!!auth; $('active').hidden=!auth;}
+async function api(path,body={},secure=true){const res=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({},body,secure?auth:{})),cache:'no-store'});if(!res.ok)throw Error(await res.text());return res;}
+function error(e){$('error').textContent=String(e);}
+$('join').onclick=async()=>{try{auth=await(await api('/join',{name:$('name').value||'Browser',pair:$('code').value,kind:'browser'},false)).json();sessionStorage.setItem('geoAuth',JSON.stringify(auth));$('code').value='';show();poll();}catch(e){error(e)}};
+$('leave').onclick=()=>{auth=null;sessionStorage.removeItem('geoAuth');sessionStorage.removeItem('geoInbox');inbox=[];$('messages').replaceChildren();seen.clear();show()};
+$('send').onclick=async()=>{try{await api('/reply',{body:$('reply').value});$('reply').value='';$('error').textContent='Reply sent.'}catch(e){error(e)}};
+function el(tag,txt){let x=document.createElement(tag);x.textContent=txt;return x;}
+function render(m){let a=el('article',''),t=el('small',new Date(m.time).toLocaleString()+' • '+m.priority);a.append(t,el('strong',m.title),el('p',m.body));if(/^https?:\/\//i.test(m.url||'')){let l=el('a','Open link');l.href=m.url;l.target='_blank';l.rel='noopener noreferrer';a.append(l)}
+if(m.file){let b=el('button','Download: '+m.file.name);b.className='secondary';b.onclick=async()=>{try{const r=await api('/file',{message:m.id}),u=URL.createObjectURL(await r.blob()),link=el('a','');link.href=u;link.download=m.file.name;link.click();setTimeout(()=>URL.revokeObjectURL(u),2000)}catch(e){error(e)}};a.append(b)}
+let b=el('button','Acknowledge');b.onclick=async()=>{try{await api('/receipt',{message:m.id,status:'read'});b.textContent='Acknowledged';b.disabled=true;m.ack=true;sessionStorage.setItem('geoInbox',JSON.stringify(inbox))}catch(e){error(e)}};if(m.ack){b.disabled=true;b.textContent='Acknowledged'}a.append(b);$('messages').prepend(a);}
+async function poll(){if(!auth||busy)return;busy=true;try{let result=await(await api('/poll')).json();for(let m of result.messages){if(!seen.has(m.id)){inbox.push(m);if(inbox.length>150)inbox.shift();sessionStorage.setItem('geoInbox',JSON.stringify(inbox));render(m);seen.add(m.id)}await api('/receipt',{message:m.id,status:'delivered'})}$('status').textContent='Connected • '+new Date().toLocaleTimeString();$('error').textContent=''}catch(e){$('status').textContent='Offline / retrying';error(e)}finally{busy=false}}
+for(let m of inbox){render(m);seen.add(m.id)}show();poll();setInterval(poll,3000);
+</script></body></html>

@@ -1,4 +1,4 @@
-name: Android portfolio source checks
+name: Android project source validation
 on: [push, pull_request]
 permissions:
   contents: read

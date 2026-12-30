@@ -1,0 +1,281 @@
+{
+  "id": "geoflow",
+  "title": "GeoFlow",
+  "version": "2.0.4",
+  "original_archive": "GeoFlow_Android_Studio_v2.0.4_Messenger_Reply_Fix.zip",
+  "file_count": 54,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "30ab49760f7cea3476ead771720cd59ab1dd98f5525b9d682f7ede458c90a788",
+      "bytes": 337
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17",
+      "bytes": 43504
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "10c13e9acafb28253b06d9bf2ebc0bbd51130a80496541e180c8a96be82ccd10",
+      "bytes": 5735
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "8c958c8443b172864f0a4c3c26f63d2e96b956719354b20154a6e99d98ad218b",
+      "bytes": 85
+    },
+    {
+      "path": "TESTING.md",
+      "sha256": "268b6b6725baec00df1723ce279905f8e5999af3832d4c6529af51bfb147dc20",
+      "bytes": 15315
+    },
+    {
+      "path": "examples/messenger-auto-replies.txt",
+      "sha256": "0d21afa7b20949aed815d73a276286d8be9024c9981bc34b934e34b19e5b1744",
+      "bytes": 193
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "e6b436ff6a08da8b8c05e0e2fc1a7f40f41701bb506cd80fc2ddfd7b6e3b3b2b",
+      "bytes": 109
+    },
+    {
+      "path": "GRADLE-NOTICE.txt",
+      "sha256": "c2de5fd9adc7ccc4e1382a0e1f38ec6e14f8ca6e28d3c20289fe80353b019aa1",
+      "bytes": 868
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "c3c0cf04da0fc239f391c774554d97d890018ab6e37e87cc62f6070d0c8c9909",
+      "bytes": 73
+    },
+    {
+      "path": "GRADLE-LICENSE.txt",
+      "sha256": "9536d88ea948603d18e232a13f5958d67807cd80828036b082bff171d2cf0703",
+      "bytes": 23622
+    },
+    {
+      "path": "gradlew.bat",
+      "sha256": "0f3ed8f03b50934cb8c48b15a470d5c20a30a5385825e48b55bcc8ea3d8f8e18",
+      "bytes": 2894
+    },
+    {
+      "path": "gradlew",
+      "sha256": "9cbbb4d68ff7fb5211c4d58f598ac9d8664c05fdcd1e5f59b7f2c3ac1ee00af0",
+      "bytes": 8784
+    },
+    {
+      "path": "README.md",
+      "sha256": "e4be47cf8b5c3307ddb52e0508f8e8837c3b29f4cecc58d3dfd90d33d8e593ab",
+      "bytes": 24274
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "6cc0e6008ba361c0735fac2aa94cbd0c925befbba98b71b490cb29f2bf9c43f3",
+      "bytes": 324
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "94378d7da37f916ee1ef2291ee0e8c2def6efe54a9f3f610a11ab3f850026cef",
+      "bytes": 732
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "sha256": "706d09dc893c193e3bdedf28135777c4651c81091cedf1228a3750de2ff1ffb7",
+      "bytes": 167
+    },
+    {
+      "path": "app/src/main/res/xml/accessibility_service.xml",
+      "sha256": "e08803be092cd2544363f1d32735ced474cf6a2a14574fd4e0bc3494b7ce5b73",
+      "bytes": 561
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "sha256": "5537d274cb19fa415ce775720af4e20656a47f0a35cf166f007ca3239c270d16",
+      "bytes": 203
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "816d34c800278aa8ad86b379c3ff75b59ffa7fa429abe32e9523072d58f0ceaf",
+      "bytes": 640
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "c02756bbc4269fe3fa52777e59e6042f3a12e87b78e3562ebc1511e129907842",
+      "bytes": 898
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_reply_status.xml",
+      "sha256": "7b275c596fc83a9e49498de97a09a0c223bd643a9c8c79d87c5e8887b32112f8",
+      "bytes": 429
+    },
+    {
+      "path": "app/src/main/res/drawable/mark.xml",
+      "sha256": "0966fbe29106f985ab9ffd951ad485f30add489568dd4594e779b253eddd8dd4",
+      "bytes": 503
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "sha256": "fafa4a5c74fb86ec18420ee48bb42f1da6447ca9f6055293e2064d62b26f4f29",
+      "bytes": 244
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "0a4372e04f3e75ee8ba497b67dae721fb619f62198b7dfec67eddb3137378490",
+      "bytes": 2747
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/Routine.java",
+      "sha256": "d7d0d68d742449f7df3d5d13d32649a80c1555061220a90fbc7cf0c20d3f21f0",
+      "bytes": 9798
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/Ui.java",
+      "sha256": "c50cef62c3e9b96c43dcb054094e9c3179f47d732111023e33e8f3ece09d2fe4",
+      "bytes": 8627
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/SocialNodes.java",
+      "sha256": "1715ef6dc6a2e12a773ff9f57ea356de291a9772f3ab0ba25e3b1e167317131e",
+      "bytes": 7471
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/SocialSession.java",
+      "sha256": "54011e38ee18771b3d966806b054dcd1e284ff72f2389395409d44f8859eca43",
+      "bytes": 17863
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/StepPreview.java",
+      "sha256": "f7f272624fd2617125d0657ca267816a37dffc6db1d218b1305d716c6831a285",
+      "bytes": 2991
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/ReplyNotificationRules.java",
+      "sha256": "53b06ad074dabddf7d920c3fc00550be912c910798eecbd5c492e9acdf0d2b37",
+      "bytes": 1798
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/ReplyPolicy.java",
+      "sha256": "6ed3671974155b80a5cf96a94cea543d022eff6719e3e836f3d66010069dc6ea",
+      "bytes": 3207
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/ReplyStopReceiver.java",
+      "sha256": "f7fcc14378ff402fbc3f3785caedfd9a51419f98a631d81114cf38c3525b3ba5",
+      "bytes": 672
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/Codec.java",
+      "sha256": "7ccd435597c0fe5081faa2ed0a3e98754b1dbe8646b3e08c3cab3b4b0f8020e3",
+      "bytes": 7027
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/Store.java",
+      "sha256": "d39793c2af68ba1f9e7e026c087c848c052f076e93a325a884126179d5ad2336",
+      "bytes": 5069
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/FlowService.java",
+      "sha256": "d1caddf85f773631dcaea5cb0be797bccf8809e3c29b8d6d6a6d4239fb3204f4",
+      "bytes": 16914
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/Apps.java",
+      "sha256": "fa96e74991d4119ae1b868fc97ee48a87cbb3130602f6e8983782a20db28ecfa",
+      "bytes": 2363
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/SocialPlan.java",
+      "sha256": "e5109f69ba810542b8d88e1c10bd1ada826fce0c06d375e99c1417f3fe5978fb",
+      "bytes": 2414
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/SocialActivity.java",
+      "sha256": "43b3bb62e0e328a6118da669d227569511eb0140bb42dd08eb05fe5b5b407f5d",
+      "bytes": 31724
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/MessengerReplies.java",
+      "sha256": "0b28b87e89212da1448eed7ccb054675619b88193a55cb69d812407224cb8c1a",
+      "bytes": 20752
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/EditHistory.java",
+      "sha256": "62d60a3a3342278532d28b680f7b52b7cc5bc3e6952067138447d9ff9dc40d0f",
+      "bytes": 872
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/ReplySchedule.java",
+      "sha256": "c40e947530935102e565800119b990099962d93e5cb903b3e91356e492eafa74",
+      "bytes": 983
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/RunCursor.java",
+      "sha256": "0d9a10ee46d24628b78d8e934fcbd27a31c5c7c91602fb08d47d6f8dd4a25d77",
+      "bytes": 968
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/MainActivity.java",
+      "sha256": "de47cc6b43dd0867f1ba67fc8031ddddd52a9160ac7435941105da90c66acf78",
+      "bytes": 44444
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/Controls.java",
+      "sha256": "00cc0f46b0e2bf339a90da61b8d72bd8a2acad13ad3175db2d149907e0eb26fa",
+      "bytes": 9937
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/PracticeActivity.java",
+      "sha256": "df0d4a682f40489ba531be34c30bc787ac8ae9b77e604c34d46ad98bc16d87a6",
+      "bytes": 4968
+    },
+    {
+      "path": "app/src/main/java/com/geo/geoflow/ReplyTemplates.java",
+      "sha256": "052d5b3eb6c9102dca197382dfb5e9d699b7fde9b8cd2ca3116f1088dc2b707f",
+      "bytes": 3201
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/ReplyNotificationRulesTest.java",
+      "sha256": "d44480c883a6ffa9799507a3f56f2642dde86e2d6a7c03f7271907322086c707",
+      "bytes": 2226
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/BackupTest.java",
+      "sha256": "de8ecff8b063db7e8ffa5e7f636ad86d12430db658d063456ec8b206399c42e8",
+      "bytes": 3273
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/ReplyPolicyTest.java",
+      "sha256": "b8b1ec95593fa1462bc062764b6b6701dbdaaf14a905b44e2c82b2d3bcdcf705",
+      "bytes": 4579
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/ReplyScheduleTest.java",
+      "sha256": "586c957a3df411f88b40ce8322d15a4a4ff6fbf44fadcff4734f25d2cd67b32e",
+      "bytes": 1466
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/PlaybackTest.java",
+      "sha256": "91d40cc27990e856b13c5abf4c276cae8db783fb70acfcd81feb94e1fa629d47",
+      "bytes": 5613
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/ReplyTemplatesTest.java",
+      "sha256": "9ad11d9d8eb0386d6507792c690fc66e41268899043f9b6baeddbc33dcf94503",
+      "bytes": 2263
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/RoutineTest.java",
+      "sha256": "e17e84c516510def78e532af9e8a40a498f0828a29ecb7c789f943df2a575834",
+      "bytes": 3317
+    },
+    {
+      "path": "app/src/test/java/com/geo/geoflow/SocialPlanTest.java",
+      "sha256": "1cef7f4e743478a0ff1982b221460cac07c3943f2872d905fec30817b4cbe86e",
+      "bytes": 2340
+    }
+  ]
+}

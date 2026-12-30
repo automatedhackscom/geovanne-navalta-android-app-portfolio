@@ -1,0 +1,101 @@
+{
+  "id": "wifi-detector",
+  "title": "Geo WiFi Detector",
+  "version": "1.2.0",
+  "original_archive": "Geo_WiFi_Detector_Android_Studio_v1.2.0.zip",
+  "file_count": 18,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "3aa4c905bed1779997c08452c2cb8c941694f3f855a4117fe53871b92db2fe88",
+      "bytes": 52
+    },
+    {
+      "path": "README.txt",
+      "sha256": "28b657cb16ae27a4102b466984b6c6986267bac5f5126e4fef9c0d46b1a561aa",
+      "bytes": 4835
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "de25f72e2e72cb86cbed43b544d4beb590e74fb8f4ff4264e4fe07a24e030e21",
+      "bytes": 604
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "sha256": "3eca15742a5bb00a444a78d9c05fa054866f373923879edf343a52e008d24e9c",
+      "bytes": 40
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "71a16397978039613f8c0b4b632f97db1c126a08a3e14c3fe959708c098bdeb9",
+      "bytes": 1079
+    },
+    {
+      "path": "app/src/main/java/com/geo/studiodemo/MainActivity.java",
+      "sha256": "3312370230df7a2aee6b855388ed76229411c582af8ecf83313da4eaca07eff2",
+      "bytes": 1515
+    },
+    {
+      "path": "app/src/main/java/com/geo/studiodemo/WifiActivity.java",
+      "sha256": "5ebd45a2b51f7644908bb7cdb0dda25388c70815c09a6d1ce9e07af12888d3d6",
+      "bytes": 39657
+    },
+    {
+      "path": "app/src/main/java/com/geo/studiodemo/WifiDetails.java",
+      "sha256": "90c3d115bc8b4d145b62ceeb1a3b3a729fbf8431b7abb4d676d166aad345be32",
+      "bytes": 3448
+    },
+    {
+      "path": "app/src/main/java/com/geo/studiodemo/WifiInsights.java",
+      "sha256": "65a7969b78a3e3539159c9887aa553b9f407ce67c317393e1e3da53a7861e5a5",
+      "bytes": 4981
+    },
+    {
+      "path": "app/src/main/res/drawable/counter_panel.xml",
+      "sha256": "69b8addfbe261304930848ed406afa07898624b8990043c97dd15f56ebcab522",
+      "bytes": 218
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher.xml",
+      "sha256": "af913c4557e3a06e3c94c5de3c0fdeec3b1cb73e5c607f3365d426b917b84105",
+      "bytes": 554
+    },
+    {
+      "path": "app/src/main/res/layout/activity_main.xml",
+      "sha256": "efb32732335806d8eb7010fd1cad73964d83265e59a25d8cbc8dafacccfef73e",
+      "bytes": 2800
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "ba61279942ef16696fdc190166d3cdad86428e57a98dde9eb71d34484c641353",
+      "bytes": 711
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "cdb5c77fbf0dab7d33fdb1a42f4b5d2d4faa4d80100394aee2981b5dd3d1f955",
+      "bytes": 470
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "966fb16c81800d8b941dcaea2339c97fc548cc589303521f1f5ecb92401e6ab0",
+      "bytes": 74
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "30ab49760f7cea3476ead771720cd59ab1dd98f5525b9d682f7ede458c90a788",
+      "bytes": 337
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+      "bytes": 76
+    },
+    {
+      "path": "settings.gradle.kts",
+      "sha256": "96fe5db0bc2bc349fb7a1312d949525c31ac1d7a15512ef71aafa5bf08806301",
+      "bytes": 293
+    }
+  ]
+}

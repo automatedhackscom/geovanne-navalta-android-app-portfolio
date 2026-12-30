@@ -1,0 +1,171 @@
+{
+  "id": "camera-recorder",
+  "title": "Geo Camera Recorder",
+  "version": "1.2.2",
+  "original_archive": "Geo_Camera_Recorder_Android_Studio_v1.2.2.zip",
+  "file_count": 32,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "3aa4c905bed1779997c08452c2cb8c941694f3f855a4117fe53871b92db2fe88",
+      "bytes": 52
+    },
+    {
+      "path": "README.txt",
+      "sha256": "2ae0f0a83f71e5e86e1617afd6d8d73abcfae4a443c6746e00c8cbce134edf54",
+      "bytes": 10377
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "4d49cabf56710e35a372e04bdb15e41e1294ae7338c1fec5f51eaae33f4aa16c",
+      "bytes": 745
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "sha256": "6c09463f8ebe4a78c97b858287f83acf855642d13868b7dd1216346278e6b678",
+      "bytes": 28
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "cd8bcb7319b109f2b134c1069feb7e6b544e3436293b3a56bf41f87c531878fe",
+      "bytes": 2142
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/CameraUtil.java",
+      "sha256": "06f1572218433c46c409c8592d67faaf1416262b359ffa46dcc6582607efd7f0",
+      "bytes": 4296
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/GalleryActivity.java",
+      "sha256": "eac8118979f0541a400100aa50e3324bad372fc6d1ca4c2e3c9378d6744ab2ff",
+      "bytes": 10212
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/GalleryFiles.java",
+      "sha256": "4f6d46756ab93ca88e05ce3cf80e5424a666e07d997e2979079b0d50042a9416",
+      "bytes": 3630
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/Health.java",
+      "sha256": "e3b8117d5bd1f2d9a1ed0aaf6cddd0b56cc889692753ebd7c934cd902ff413e4",
+      "bytes": 1009
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/LivePreview.java",
+      "sha256": "9c0bcaedfe11ce56148d266580971a2daefe3d8104f185dee89df0e3435cb48c",
+      "bytes": 2265
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/MainActivity.java",
+      "sha256": "94fa97f410091c4dfdf56090d2da9e1a40fcaff113201890c58805f1cd3d62f0",
+      "bytes": 23026
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/PlaybackAudio.java",
+      "sha256": "6f3db915b574fd3d36ff0a459de6e40e62bf70ae8fbf5a330c66236e8e110e82",
+      "bytes": 5398
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/ProActivity.java",
+      "sha256": "7d20bc5f36755e55a2afdd530c81c5c38070b3df559f3b11cd81be9b28a63154",
+      "bytes": 6533
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/ProSettings.java",
+      "sha256": "49fa4bfe3c011902081a3a41cccda0609e5887cd136756ebe81aed7436f50539",
+      "bytes": 4268
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/RecorderService.java",
+      "sha256": "b3d9bae9d7b5106962908aedcd79debc97150b87f025b7c9dc799d3773a97a1a",
+      "bytes": 19080
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/RecordingControls.java",
+      "sha256": "8fc58236f9250d3fb9773a458dab7c1839349448df969e0f878d1473e7585ad1",
+      "bytes": 6097
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/Remux.java",
+      "sha256": "1c439dd82e8fd480ceaa4fe8d59242ba6d622ba22e09f8588d8f231b5a02f702",
+      "bytes": 1915
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/ScreenRecorderService.java",
+      "sha256": "cc6ea088b6f9452fa136b79941838ab558620d191dfedbc1f3486da2d5d0cfc1",
+      "bytes": 12455
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/ScreenSize.java",
+      "sha256": "92e170a77719f5360ec43d4546c0015cbf3e4c1ad2de8299aea8d937fa46caab",
+      "bytes": 474
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/Segments.java",
+      "sha256": "461a72076f2303deb17c344393660c7b3179ec24280d1407a8073b7ed3af6a03",
+      "bytes": 3383
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/VideoEditor.java",
+      "sha256": "7cda17e1700ad37b7fc74f133ec72f188bf5951db40f14ecf80e034a4e58737d",
+      "bytes": 6503
+    },
+    {
+      "path": "app/src/main/java/com/geo/camerarecorder/ZoomMath.java",
+      "sha256": "e37d5c87bd079d7bdcab3e48f84d29e018e7400d77b72af52edee4c3db2fa732",
+      "bytes": 2480
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_camera.xml",
+      "sha256": "a5459c74f7b7d94178c2677ad31e26a37c3159762ff1b1c039a3ade92e6f5580",
+      "bytes": 529
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "bc392620bafc6c6d27cacd025268d19e6c75abc0aecd6cb0bcb7be4bdd2e0138",
+      "bytes": 405
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "966fb16c81800d8b941dcaea2339c97fc548cc589303521f1f5ecb92401e6ab0",
+      "bytes": 74
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "30ab49760f7cea3476ead771720cd59ab1dd98f5525b9d682f7ede458c90a788",
+      "bytes": 337
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+      "bytes": 76
+    },
+    {
+      "path": "settings.gradle.kts",
+      "sha256": "ba9a64c05ebdc86cd2d24c3596648d5e6f97d165c0273123cc0f464f1715c5e6",
+      "bytes": 290
+    },
+    {
+      "path": "tests/KeyframeTest.java",
+      "sha256": "f813b9f85fe1e11328eca486cf5f1f55efcf687144056c8b67557968f48146e7",
+      "bytes": 711
+    },
+    {
+      "path": "tests/ScreenSizeTest.java",
+      "sha256": "b933159fe7aa417002fcdebec0e3e4cdf401515e8ae6b037ed437c19e91e697e",
+      "bytes": 446
+    },
+    {
+      "path": "tests/ZoomMathTest.java",
+      "sha256": "0d818a78efce98049ab0a3ebdf760c75f1706f22dbb890ce31e9129247012547",
+      "bytes": 997
+    },
+    {
+      "path": "tests/ZoomPatternTest.java",
+      "sha256": "5ebb2e5675ada10647a1ea2769359c9780afcadf3780cde13c06ae9703b10755",
+      "bytes": 747
+    }
+  ]
+}

@@ -1,16 +1,17 @@
 from pathlib import Path
-import json,hashlib,xml.etree.ElementTree as ET
+import hashlib,json,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parents[1]
-m=json.loads((root/'manifest.json').read_text())
-count=0
-for rec in m['projects']:
- p=root/'apps'/rec['id']; q=json.loads((p/'manifest.json').read_text())
- assert len(q['files'])==rec['file_count']
- actual={x.relative_to(p).as_posix() for x in (p/'source').rglob('*') if x.is_file()}
- assert actual=={f['path'] for f in q['files']}
- for f in q['files']:
-  path=p/f['path']; assert path.resolve().is_relative_to(p.resolve())
-  b=path.read_bytes();assert len(b)==f['bytes'] and hashlib.sha256(b).hexdigest()==f['sha256']
-  if path.suffix=='.xml':ET.fromstring(b)
-  count+=1
-print(f'PASS: {len(m["projects"])} project manifests, {count} file hashes and XML syntax')
+manifest=json.loads((root/'manifest.json').read_text())
+total=0
+for app in manifest['projects']:
+ d=root/'apps'/app['id']; m=json.loads((d/'source-integrity.json').read_text())
+ assert (d/'app/src/main/AndroidManifest.xml').is_file()
+ assert any((d/p).is_file() for p in ('settings.gradle','settings.gradle.kts'))
+ assert any((d/p).is_file() for p in ('app/build.gradle','app/build.gradle.kts'))
+ assert len(m['files']) == app['file_count']
+ for f in m['files']:
+  p=d/f['path']; assert p.resolve().is_relative_to(d.resolve())
+  b=p.read_bytes();assert hashlib.sha256(b).hexdigest()==f['sha256'] and len(b)==f['bytes'],p
+  if p.suffix=='.xml':ET.fromstring(b)
+  total+=1
+print(f'PASS: {len(manifest["projects"])} Android Studio projects; {total} archived files verified')

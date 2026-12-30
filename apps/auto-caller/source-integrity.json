@@ -1,0 +1,91 @@
+{
+  "id": "auto-caller",
+  "title": "Geo Auto Caller",
+  "version": "1.3.0",
+  "original_archive": "GeoAutoCaller_v1.3.0_AndroidStudio.zip",
+  "file_count": 16,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "97ab2f0d30478a4c78a8b28d7f9a702156fc9b6a2d0ade0d5bf57960e6239a09",
+      "bytes": 49
+    },
+    {
+      "path": "README.md",
+      "sha256": "81333bff4ff9d1c7abcdae9ccbd2168a42e13784118a25859d03a9f38ba0d680",
+      "bytes": 8683
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "7ab0d2cfe201d57857e0bc8ba810e748de671569300824ad494b98304d5756c9",
+      "bytes": 375
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "3f7405c0419338f3d381601e7fcc932610037280c5a15f3478939f3958c569ad",
+      "bytes": 2174
+    },
+    {
+      "path": "app/src/main/java/com/geo/autocaller/CallEngine.java",
+      "sha256": "ae5dd8b92cea3042442eedc8018f871186f0d66716be0a59ab86c3e7b132783e",
+      "bytes": 10670
+    },
+    {
+      "path": "app/src/main/java/com/geo/autocaller/GeoInCallService.java",
+      "sha256": "26f9460f0ed44570a682e89b1fecaf6bf0a78e412d8ddffe0585e85b5fe9be9a",
+      "bytes": 3963
+    },
+    {
+      "path": "app/src/main/java/com/geo/autocaller/MainActivity.java",
+      "sha256": "2b05af420854721fd618d982bb2c17281843e0a3488022d3e51e5bfbc07f2c8a",
+      "bytes": 28412
+    },
+    {
+      "path": "app/src/main/java/com/geo/autocaller/SessionService.java",
+      "sha256": "f0e6bbccb5a86018c9b11b56619014106cb71f761325f252a6ce5b2e11d47c0e",
+      "bytes": 8223
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_app.xml",
+      "sha256": "5c7eaefca6e9ab7759c5402123867d0ab2fd832ae2202e6da9aa82a85fbe006b",
+      "bytes": 623
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_phone.xml",
+      "sha256": "c0cb471fe58abd1d120b3312fc449508d69bb9ebeeeed3073aaea7f4dd8fb492",
+      "bytes": 306
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "c0544535460f0d52073985434f281e74177d2f7a9f1f6108e3eb41a6d9b165ce",
+      "bytes": 789
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "bytes": 69
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "7811b7e9709748edc54d01918ac1b2acce8a9884d5cdd29e42d204d7d052dbf1",
+      "bytes": 337
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4667473ab79d19d7b6d3f7c341c798a60b413fa3aa08587ce81809a58c797904",
+      "bytes": 77
+    },
+    {
+      "path": "sample-numbers.txt",
+      "sha256": "bafe6156137fbaf27fc2fccdc50d7e3a79a22712ed85c2fdeaaffc04d8a5a1f6",
+      "bytes": 132
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "a08f789e291554d3999cb123d018e1c5f05e7e1246173c1fed5d23f327e7737b",
+      "bytes": 274
+    }
+  ]
+}

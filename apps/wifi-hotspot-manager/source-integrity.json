@@ -1,0 +1,156 @@
+{
+  "id": "wifi-hotspot-manager",
+  "title": "Geo WiFi Hotspot Manager",
+  "version": "1.0.0",
+  "original_archive": "Geo_WiFi_Hotspot_Manager_Android_Studio_v1.0.0.zip",
+  "file_count": 29,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "3256e6a4bacbb04787b346d74b418734b03246092a15703cf2acd926c4b00e90",
+      "bytes": 340
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046",
+      "bytes": 43583
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "90fb637870cd2842608681c00556868fca52c442fdd4cb6fea4e83ba47e4b6bf",
+      "bytes": 66
+    },
+    {
+      "path": "FEATURES.md",
+      "sha256": "c2300e17cead6b4ab99ac154382ef18a4e45f9fa4cb3748df436b7238b40ed05",
+      "bytes": 5107
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "e6b436ff6a08da8b8c05e0e2fc1a7f40f41701bb506cd80fc2ddfd7b6e3b3b2b",
+      "bytes": 109
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "647b2e0163d7fbf142f1fbac226bb154e005f762634e0b1f1971dd8de4e50c42",
+      "bytes": 74
+    },
+    {
+      "path": "gradlew.bat",
+      "sha256": "9327bbcd9bd0458639d1d6725ef0b9875b48a55aea86d7defd5e7d4eacfe08cb",
+      "bytes": 265
+    },
+    {
+      "path": "gradlew",
+      "sha256": "68971d8bc69ba1c0b6eb4f6729f01566474570d8b884834ca08e74bfc085de76",
+      "bytes": 214
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "fab15e12c06c45be5f8d1f5051f717ff81d82a865bbe31e9819d0736b41733f5",
+      "bytes": 3170
+    },
+    {
+      "path": "README.md",
+      "sha256": "981333ed77037fa974cbe993aaa6cb19a2b87b3a1ddfba39e9f1444749b578be",
+      "bytes": 8733
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "0a934fa0b9cb2c948ec057554f46707cbc6e3afef4e2ad121e1f6f1ddb7374e5",
+      "bytes": 282
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "8badaf8aca41d0246d7ef8f905f52280fe047d9435f5b60141b96a5de627d494",
+      "bytes": 602
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "sha256": "2491f2ed2cc9b484d278b36726fd3d4ba4d2c708d5ed7a840f0fb7996dd4fa60",
+      "bytes": 62
+    },
+    {
+      "path": "app/src/main/assets/portal.html",
+      "sha256": "0178b2889b992ca2ca19cb1bb3f6a61ad4c923080689f089b949c8c46778c319",
+      "bytes": 4402
+    },
+    {
+      "path": "app/src/main/res/xml/widget_info.xml",
+      "sha256": "4db9a7e80134ee40928a97fde431b63450e44e41e740ca37f6e162dd1a0c381f",
+      "bytes": 321
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "2eedb103086f3862415204432ae9df771cef94e3da8dffbd715125e0b5fa6c06",
+      "bytes": 499
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "4e72492c1c39598afc152e99df0daba50fe63ebb2ac7b863c1f4705b22cd2d17",
+      "bytes": 142
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_hotspot.xml",
+      "sha256": "b58b5dbf28e52d8c08a9d3c8a3db68cd5771e561cd2fcfab7f374adc37138703",
+      "bytes": 456
+    },
+    {
+      "path": "app/src/main/res/layout/widget.xml",
+      "sha256": "a4ad03598ce348294e46516ee4586ac1fb9a48cbb4f3a3281a41603b0685e427",
+      "bytes": 694
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "17a467c919db2b242c808a3c4695f7040f8d2dfccf2a817ad254640789d27969",
+      "bytes": 2626
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/BootReceiver.java",
+      "sha256": "5938c7e0c4b4614e216509a6fc5dac72e5cd1e1969c107339f03cb2f0da9c910",
+      "bytes": 978
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/HotspotService.java",
+      "sha256": "ee645bf3638cc16411b4052d3a310aa9b6031c5d63ec3c3709ecdd673a0612b8",
+      "bytes": 15859
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/LocalServer.java",
+      "sha256": "3d10cfa66fde8c96c1dbcdeb3d4515110b6c3cbb4074d5a5163f2e0519fdc8f0",
+      "bytes": 7242
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/HotspotWidget.java",
+      "sha256": "45e29f9c73e7ecda0efada2fcad8ce122f51d5e93e0eea164abaed4768ed006e",
+      "bytes": 498
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/Data.java",
+      "sha256": "af12079edb969c38a43bfb27e2d651a9f13b88690b461de65cf5891cc46374f4",
+      "bytes": 9673
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/MainActivity.java",
+      "sha256": "8d29c6c5c17bd4e89057a3d050d63f28c9b08da8d5109b7e4ae1e423cddd1797",
+      "bytes": 47865
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/ReceiverClient.java",
+      "sha256": "2d6f4d73c89b9eafe293608291375dba102ea16681d0fac250be56ac738b0402",
+      "bytes": 2691
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/NetworkTools.java",
+      "sha256": "c73fd9ea0f9c95f64b0734d9ae6b283e486989a76b77a03e616ae595989c2056",
+      "bytes": 4058
+    },
+    {
+      "path": "app/src/main/java/com/geo/hotspotmanager/HotspotTile.java",
+      "sha256": "ff023c857b6f0fb5b88379d5c07d38eb6515bb9a015d9eb84d85a8dd53b4380d",
+      "bytes": 793
+    }
+  ]
+}

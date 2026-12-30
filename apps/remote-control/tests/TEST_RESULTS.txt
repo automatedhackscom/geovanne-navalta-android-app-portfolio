@@ -1,0 +1,22 @@
+warning: [options] system modules path not set in conjunction with -source 17
+1 warning
+PASS 210 protocol and session-window checks
+PASS 22 fit/fill/zoom/pan coordinate checks
+PASS actual EC generated certificate and pinned JVM TLSv1.3 + TLSv1.2 handshakes
+PASS actual RSA generated certificate and pinned JVM TLSv1.3 + TLSv1.2 handshakes
+PASS incorrect PIN rejected for EC and RSA; fresh identities have different pins
+PASS expired and not-yet-valid certificates rejected despite matching PIN
+PASS bounded automatic recovery, actual alternate handshake, cancellation and fail-closed final outcome
+PASS secure cipher allowlist, redacted diagnostics and invalid PIN format
+PASS Java 17 syntax parsing: 17 application source files
+PASS AAPT string apostrophe regression check
+PASS XML parsing, permission allowlist and Accessibility declaration: 6 XML files
+PASS source checks for intentionally excluded capabilities
+PASS QR lifetime and source scope-revision checks
+
+Android build attempt:
+./gradlew --no-daemon :app:assembleDebug
+BLOCKED before Gradle initialization: java.net.UnknownHostException: services.gradle.org
+This environment could not download Gradle 8.11.1. Android API type checking,
+APK assembly, physical device testing, background/lock lifecycle, remote text
+editor and actual application launch behavior remain unverified.

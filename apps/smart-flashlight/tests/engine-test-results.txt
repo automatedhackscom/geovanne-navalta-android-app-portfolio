@@ -1,0 +1,36 @@
+PASS daytime window starts inclusive
+PASS daytime window ends exclusive
+PASS overnight 23:00
+PASS overnight 02:00
+PASS overnight midday excluded
+PASS equal times disabled
+PASS unknown sensor remains off
+PASS dark debounce before 3s
+PASS dark stable 3 seconds
+PASS hysteresis middle retains on
+PASS minimum on dwell suppresses flicker
+PASS bright debounce begins after dwell
+PASS bright stable off
+PASS timer active 59 seconds
+PASS timer expiry exact
+PASS blink on phase
+PASS blink off phase
+PASS blink repeats
+PASS low battery overrides modes
+PASS SOS first dot
+PASS SOS first gap
+PASS SOS second dot
+PASS shake begins off
+PASS shake turns on
+PASS shake cooldown
+PASS second shake turns off
+PASS motion holds
+PASS motion expires
+PASS combined dark outside schedule
+PASS combined dark inside schedule
+PASS custom rule matches overnight
+PASS custom rule misses daytime
+PASS OFF rule overrides matching ON
+PASS nonmatching OFF rule does not override
+PASS rule serialization round-trip
+ALL 35 assertions passed.

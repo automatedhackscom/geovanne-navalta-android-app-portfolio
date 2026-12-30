@@ -1,0 +1,39 @@
+{
+  "application": "Geo Smart Text Scanner",
+  "version": "1.1.0",
+  "versionCode": 2,
+  "date": "2026-12-29",
+  "original_zip_sha256": "8c95d8ad077ce18f07cf0aacb719e4ac2fcb55575d8eb1654d1a0ea4ff87caf5",
+  "features_source_implementation": 40,
+  "pure_jvm": {
+    "status": "PASS",
+    "assertions": 46,
+    "source_level": 17,
+    "runner": "java validation/HostRegression.java"
+  },
+  "java_syntax": {
+    "status": "PASS",
+    "files": 13,
+    "scope": "Parsing only, not Android type resolution"
+  },
+  "static_checks": {
+    "status": "PASS",
+    "count": 19,
+    "runner": "python validation/static_validate.py"
+  },
+  "android_gradle": {
+    "status": "BLOCKED",
+    "reason": "Gradle distribution network unreachable; Android SDK not available",
+    "attempted_tasks": [
+      ":app:assembleDebug",
+      ":app:testDebugUnitTest",
+      ":app:lintDebug"
+    ]
+  },
+  "android_runtime": {
+    "status": "NOT_TESTED",
+    "device": "Samsung Galaxy A16 5G",
+    "checklist": "docs/DEVICE_TEST_CHECKLIST.md"
+  },
+  "apk_included": false
+}

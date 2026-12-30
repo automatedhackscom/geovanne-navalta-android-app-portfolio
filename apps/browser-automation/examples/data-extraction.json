@@ -1,0 +1,10 @@
+[
+  {"action":"setVariable","name":"destination","value":"https://example.com"},
+  {"action":"goto","url":"${destination}"},
+  {"action":"waitForSelector","selector":"h1","timeoutMs":20000},
+  {"action":"assertVisible","selector":"h1"},
+  {"action":"textContent","selector":"h1","saveAs":"heading"},
+  {"action":"assertVariable","name":"heading","value":"Example Domain"},
+  {"action":"extractLinks","saveAs":"links"},
+  {"action":"screenshot"}
+]

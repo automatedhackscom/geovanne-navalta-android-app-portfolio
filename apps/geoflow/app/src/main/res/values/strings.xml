@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GeoFlow</string>
+    <string name="practice">GeoFlow Practice</string>
+    <string name="service_name">GeoFlow Controls</string>
+    <string name="service_summary">Magpatakbo ng mga tap at swipe na ikaw ang nagtakda.</string>
+    <string name="service_description">Makakapagpadala ang GeoFlow ng mga gesture at makakakita ng impormasyon sa aktibong window. Sinusuri nito ang package at mga hangganan ng window. Kapag pinili mo ang hakbang na Teksto, susuriin ang uri at focus ng field at papalitan ang laman nito. Sa Social Automation, sinusuri ang mga label at ID ng video controls sa target window. Walang screenshot o internet permission. Gumagana lang ang mga kontrol kapag sinimulan mo ang routine o pumili ka ng lokasyon. Pindutin ang Stop para huminto.</string>
+    <string name="practice_total">Tap  %1$d     ·     Swipe  %2$d</string>
+</resources>

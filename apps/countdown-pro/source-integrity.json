@@ -1,0 +1,171 @@
+{
+  "id": "countdown-pro",
+  "title": "Geo Countdown Pro",
+  "version": "2.1.0",
+  "original_archive": "GeoCountdownPro_Android_v2.1.0.zip",
+  "file_count": 32,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "TEST_ON_ANDROID.md",
+      "sha256": "2a269ca316453e10c76df7452bf15616cffc6d6f88e6e6c4c997da56e52d77ef",
+      "bytes": 2954
+    },
+    {
+      "path": "VALIDATION.json",
+      "sha256": "b36724f1b2e940ccd36e409cfa992a1b022384885d62eacee818e2c77cca9edb",
+      "bytes": 395
+    },
+    {
+      "path": "tests/run-math-tests.sh",
+      "sha256": "4b351e026fb73c9dbfe2cc229e1c9596a5afbd22ecb9fc3c59bacbbbbd4d2b26",
+      "bytes": 78
+    },
+    {
+      "path": "tests/SourceCheck.java",
+      "sha256": "7d33be3ef50020de1be9e27782963c8b1b560df947f7dc6fe7e1781829cb104c",
+      "bytes": 2500
+    },
+    {
+      "path": "tests/TaskPresentationTest.java",
+      "sha256": "01b320fe3373e24f7fd299ef83766ceb1ce36f04c4a68815125d9e841dbf9536",
+      "bytes": 1537
+    },
+    {
+      "path": "tests/check_project.py",
+      "sha256": "5b172b0e1a585ae1711ea2b23258315f4a971b6dbcb35c7ab4356ec7d7baecc1",
+      "bytes": 2865
+    },
+    {
+      "path": "tests/SecondsMathTest.java",
+      "sha256": "486a09bd45fcab9b7d1597da3b86135edaedec812e8412c048c234494c1e90da",
+      "bytes": 1834
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+      "bytes": 76
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "bytes": 69
+    },
+    {
+      "path": "README.md",
+      "sha256": "cd5137edbe7ea53f1edfcd16e670f067f7e6727105e79d09e61a43cfc25805fe",
+      "bytes": 8370
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "a9828b863e8c661ac020aff6ed6d0f79668cc356657c07816911fa5c73e6d742",
+      "bytes": 276
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "7e9ce37ff9fbd590871de62e4737a1d6af6ce192eae2359d0752d84e4193be63",
+      "bytes": 337
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "f503523885719531a79280ed270653479f439a0a75f9c42440fa3972e5283714",
+      "bytes": 796
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_timer_notification.xml",
+      "sha256": "0bf3e3fef86afe3511b0c37037263b962fbc0c5c6cb0052132a057838180c0f6",
+      "bytes": 344
+    },
+    {
+      "path": "app/src/main/res/drawable/icon_bg.xml",
+      "sha256": "01d5fd62aaed4baeb551ba6aba29f41c6f7e3778b48881794ff015426a7ff9ea",
+      "bytes": 358
+    },
+    {
+      "path": "app/src/main/res/drawable/icon_fg.xml",
+      "sha256": "c6a08b6dab13736a64f0d30608e3761b0fc5a1cd4da3ce2a9d63434e7552b602",
+      "bytes": 743
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "4523eb621d67a55592aa9ce890288f8f77f8b06fdb00665928f7aa7a891b0cec",
+      "bytes": 202
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "4523eb621d67a55592aa9ce890288f8f77f8b06fdb00665928f7aa7a891b0cec",
+      "bytes": 202
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml",
+      "sha256": "e4c3ee7d8c61e341404e4044fb51103f432605505381a9153f8b7c5ead59bdd6",
+      "bytes": 257
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "sha256": "e4c3ee7d8c61e341404e4044fb51103f432605505381a9153f8b7c5ead59bdd6",
+      "bytes": 257
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "2159ac5394a556f3b5fa8adad7b086666e2505b99094474bd16b46e45cf48849",
+      "bytes": 2488
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/State.java",
+      "sha256": "e9b7f8e5a9edcd59b55606b600fd1ddb3005ca0016b295d4c7b71a0221ebe11a",
+      "bytes": 932
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/SessionMath.java",
+      "sha256": "7aa84376fec292198a0309ddce99f7e917fd5eb2fbe21a61357408ee29c585eb",
+      "bytes": 497
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/SecondsMath.java",
+      "sha256": "09c3da74a6438bca9f829e1953029ba805e861b95fb1f4ff787009fb6f041b34",
+      "bytes": 1511
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/TaskPresentation.java",
+      "sha256": "25dcc3cd64a20171b750f13ea9b6e39486c28a85680d85829b5d83cc7bc12646",
+      "bytes": 526
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/AlarmReceiver.java",
+      "sha256": "3a31f4fe483aaffa52a203c2b014eb4f24423952cec119e3ef8fdecce3d27504",
+      "bytes": 1207
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/SessionReport.java",
+      "sha256": "53309047d6143c8d43fff9cd450d645cb7ecc4799ddcca4939f5835764b40b29",
+      "bytes": 9915
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/CaptureService.java",
+      "sha256": "8801f744e6bb435b6be2596e8ad7d915f79129e9bf8a15d8dcf8d357cee5435c",
+      "bytes": 23602
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/MainActivity.java",
+      "sha256": "950a2e00ed59ea5b7161b0bffab7f12378edf8c9a3fc451cbe6013da457760f3",
+      "bytes": 37275
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/TaskStore.java",
+      "sha256": "353df7be65a223a9299f86c95bad5fd154f251e578891514923e62f6f7c10f96",
+      "bytes": 14402
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/FloatingOverlay.java",
+      "sha256": "0378761f314a3b5fdc78f2271b0d569458aabc5f0c11ba839a247acf7704e8f8",
+      "bytes": 8304
+    },
+    {
+      "path": "app/src/main/java/com/geo/countdown/TimerService.java",
+      "sha256": "f43c672bdf3a97d4c755e52c4831ef817b5c31f74da08d7ea6c771837c0e5f47",
+      "bytes": 8363
+    }
+  ]
+}

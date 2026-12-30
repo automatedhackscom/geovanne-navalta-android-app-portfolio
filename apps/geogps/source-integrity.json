@@ -1,0 +1,54 @@
+{
+  "id": "geogps",
+  "title": "Geo GPS",
+  "version": "1.3.0",
+  "original_archive": "GeoGPS_Android_v1.3.0.zip",
+  "file_count": 8,
+  "removed": [],
+  "changed": [
+    "app/src/main/java/com/geo/gps/MainActivity.java",
+    "app/src/main/java/com/geo/gps/TrackingService.java"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9ef83645727984fc4a6dce22cdc75c509fd175b52db0bbfc36ebacaf341be410",
+      "bytes": 291
+    },
+    {
+      "path": "app/src/main/java/com/geo/gps/MainActivity.java",
+      "sha256": "9ff93ab6fbdfcff1f889c8196aa76f3d84e716f9fb803ce27734d02b6f6abe67",
+      "bytes": 4217
+    },
+    {
+      "path": "app/src/main/java/com/geo/gps/TrackingService.java",
+      "sha256": "dce39bf6c9ecf07f824ce30e5c89c97ef26aca9036ea47b2c71a87816a5fc570",
+      "bytes": 4071
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "d3d809dbc8db4a0c032a903d9ce3ed056e5ecfa6723c8785955ca16b8acd2835",
+      "bytes": 1040
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_gps.xml",
+      "sha256": "e7dd4b62c08171bf8e324a57cae91d9d7aff85c900a172a42eded11a89fcd6fc",
+      "bytes": 432
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "97da5e1accbeca73401beaa88fcb4d4db753992b6af41adbefaa633cd0ee3f18",
+      "bytes": 387
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "715f7d343f4a4bc2ab26c3b2140a5b8576761cf7c5968c9d85b526687a875988",
+      "bytes": 265
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "bytes": 69
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "browser-automation",
+  "title": "Geo Android Browser Automation",
+  "version": "3.0.0",
+  "original_archive": "Geo_Android_Browser_Automation_v3.0.0_Professional.zip",
+  "file_count": 31,
+  "removed": [],
+  "changed": [],
+  "files": [
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "1b9cd6961ee86eea17b2f912bddb22030492db23fc6dff07da6c30eccaaab0c4",
+      "bytes": 340
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17",
+      "bytes": 43504
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "97ab2f0d30478a4c78a8b28d7f9a702156fc9b6a2d0ade0d5bf57960e6239a09",
+      "bytes": 49
+    },
+    {
+      "path": "examples/data-extraction.json",
+      "sha256": "fc4304caeb98aff9284a8393dd7277e5a77625230319da8892e90d6053127880",
+      "bytes": 447
+    },
+    {
+      "path": "examples/example.json",
+      "sha256": "117d605053cc1062a8a86541c881416e60d407cee7971e10fc4d228104b9f675",
+      "bytes": 171
+    },
+    {
+      "path": "examples/advanced.json",
+      "sha256": "7eeb64a9f7cd130749af129dbef0170f25a52397eeec5b6a8aba3cb7b5c303b7",
+      "bytes": 493
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "0e829871bf5391cbb21c1a2140daa56d4f4cb9880321ff71b493d05eee288cca",
+      "bytes": 100
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "6890efa07ab0063bcbdf50cc89686d90bddd1d02af5e5ada6d499d8c3e9b6aa8",
+      "bytes": 70
+    },
+    {
+      "path": "gradlew.bat",
+      "sha256": "b3a0691e9d364fb4686366b45b24f7efcf3d41eef4af7f1581e6803183d06756",
+      "bytes": 302
+    },
+    {
+      "path": "gradlew",
+      "sha256": "2ab53535a00e351e8c1febb3fc09b1303b763ac0b66da50f9e171a244459011c",
+      "bytes": 295
+    },
+    {
+      "path": "README.md",
+      "sha256": "6a4e2bddd8e84ac6b5150563514cbb102ee85b1d04d919a5f61c7ba87a0f135c",
+      "bytes": 7495
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "f2398bc60702bfe253dbec4822517c1c65a911bd17ce361a174384e3780c3c2b",
+      "bytes": 281
+    },
+    {
+      "path": "QA_REPORT.md",
+      "sha256": "efd6d6819144cfd07e7364f95a54c5e349c623dbba3562fb59574fee6099ceb7",
+      "bytes": 1637
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "fbaa2c79b838cfe8cc212625f66429a6ac051fa48fbd1454a469dbc7fed97593",
+      "bytes": 463
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "9d77bc50b63613c0923cc750b7df86a5952191fd3e2a0f007524f11c2f643a7c",
+      "bytes": 602
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_geo.xml",
+      "sha256": "59c3aef6e80ea1e9824d3f90e802b5e63b2b860fb47c9e0ac15d5783222574f3",
+      "bytes": 677
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "c90b653b742212f4ae0cdf43912d9ad7ee020cf0bb1ccc7bfcb27730c9a15cac",
+      "bytes": 770
+    },
+    {
+      "path": "app/src/main/java/com/geo/automation/Workflow.java",
+      "sha256": "740f86bdc92f3de1ea6912e5de846ccf0e349ec53bc8f955484b1cceb6116bd2",
+      "bytes": 11091
+    },
+    {
+      "path": "app/src/main/java/com/geo/automation/Runner.java",
+      "sha256": "11339b86a708d1c9bfa0529c3042224d5dd92424d2092b585e506e62dcd63759",
+      "bytes": 8018
+    },
+    {
+      "path": "app/src/main/java/com/geo/automation/MainActivity.java",
+      "sha256": "797d93b0b22453d885364c271fb5cac531c716b04bb660742042354e58052db4",
+      "bytes": 59117
+    },
+    {
+      "path": "qa/run-source-checks.sh",
+      "sha256": "edb242d7f33516726d8b8547973cd34a1d8c76c587e4e9a442c3663d37ad6798",
+      "bytes": 763
+    },
+    {
+      "path": "qa/testsrc/android/os/Handler.java",
+      "sha256": "1ea3805a6e499824df3dcfeacd60fc8c07a0a4e8a5241406df7cf420d410fe7d",
+      "bytes": 616
+    },
+    {
+      "path": "qa/testsrc/android/os/Looper.java",
+      "sha256": "b40fdb842e37640f8e738fec8b9620ddb4ce22a804250838b4efd0c52d66870c",
+      "bytes": 101
+    },
+    {
+      "path": "qa/testsrc/android/os/SystemClock.java",
+      "sha256": "26efec1593cf961aafa98b8fbaa7536b2331aa8ce8ffb749e42750d41882cd64",
+      "bytes": 107
+    },
+    {
+      "path": "qa/testsrc/android/webkit/WebView.java",
+      "sha256": "981c07da5a0d11d2ac17baa379fd8b22f24b58759f760b30a152863237063fb0",
+      "bytes": 293
+    },
+    {
+      "path": "qa/testsrc/com/geo/automation/TestEngine.java",
+      "sha256": "e89b8857aca95729083dd6cee73cc83aa648b1009367a253b9b45a42dbff2b3e",
+      "bytes": 3791
+    },
+    {
+      "path": "qa/testsrc/org/json/JSONArray.java",
+      "sha256": "34b4c059241bd907e3a0f3153bd2b5e67808aa7322989892e45b7391e2ebf0ef",
+      "bytes": 622
+    },
+    {
+      "path": "qa/testsrc/org/json/JSONObject.java",
+      "sha256": "401dabc9af494bc8eefad3cc3fe87e7dcbb4c82bc3db2a59d5e216f4634b0dae",
+      "bytes": 1682
+    },
+    {
+      "path": "qa/testsrc/org/json/JSONException.java",
+      "sha256": "ea96477d16cff3a404b8b2e486242dcb3a4980459427518c1923f221a831c597",
+      "bytes": 121
+    },
+    {
+      "path": "qa/ParseJava.java",
+      "sha256": "d1f59790d55a0efe49caf9619efd3469dc23798d758c7e7d0a9dcd506fab4c94",
+      "bytes": 869
+    }
+  ]
+}

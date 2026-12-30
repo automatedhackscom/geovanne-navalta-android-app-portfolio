@@ -1,0 +1,4 @@
+Geo Neon Blocks v1.0.0
+Engine: PASS — 3161 assertions, including randomized gameplay (javac --release 17).
+Android build: NOT RUN — Android SDK and Gradle unavailable.
+Device/emulator UI, audio and touch: NOT RUN.

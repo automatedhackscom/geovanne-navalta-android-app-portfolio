@@ -8,7 +8,7 @@ run(){
  local classes="$1"; shift
  local dir="$tmp/$app"; mkdir -p "$dir"
  local paths=()
- for file in "$@"; do paths+=("$(find "apps/$app/source" -name "$file" -type f)"); done
+ for file in "$@"; do paths+=("$(find "apps/$app" -name "$file" -type f)"); done
  java com.sun.tools.javac.Main -source 17 -target 17 -d "$dir" "${paths[@]}"
  for cls in $classes; do java -cp "$dir" "$cls"; done
 }

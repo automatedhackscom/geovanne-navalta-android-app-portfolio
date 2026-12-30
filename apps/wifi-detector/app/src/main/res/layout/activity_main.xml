@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#0B1220">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/eyebrow" android:textColor="#55D6BE" android:textSize="12sp" android:letterSpacing="0.12" android:gravity="center"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/headline" android:textColor="#FFFFFF" android:textSize="32sp" android:textStyle="bold" android:gravity="center"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/description" android:textColor="#B9C9DE" android:textSize="16sp" android:gravity="center"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp" android:orientation="vertical" android:gravity="center" android:padding="24dp" android:background="@drawable/counter_panel">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/counter_label" android:textColor="#B9C9DE" android:textSize="12sp"/>
+            <TextView android:id="@+id/counter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="64sp" android:textStyle="bold" android:accessibilityLiveRegion="polite"/>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="#55D6BE" android:textSize="15sp"/>
+        </LinearLayout>
+        <Button android:id="@+id/test_button" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="24dp" android:text="@string/test" android:backgroundTint="#55D6BE" android:textColor="#0B1220" android:textAllCaps="false"/>
+        <Button android:id="@+id/reset_button" android:layout_width="match_parent" android:layout_height="56dp" android:text="@string/reset" android:backgroundTint="#25354A" android:textColor="#FFFFFF" android:textAllCaps="false"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/footer" android:textColor="#A3B5C9" android:textSize="13sp" android:gravity="center"/>
+    </LinearLayout>
+</ScrollView>

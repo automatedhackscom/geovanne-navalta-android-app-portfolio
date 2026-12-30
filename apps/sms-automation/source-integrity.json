@@ -1,0 +1,113 @@
+{
+  "id": "sms-automation",
+  "title": "Geo SMS Automation",
+  "version": "1.1.0",
+  "original_archive": "Geo_SMS_Automation_v1.1.0_Android_Studio.zip",
+  "file_count": 20,
+  "removed": [
+    "samples/recipients-format.txt"
+  ],
+  "changed": [],
+  "files": [
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "3d91f0932da99885c41e9dc4e85c9f9a2d3bfef4f0ad87473014dc0827a94884",
+      "bytes": 250
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "bytes": 69
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "c7d01aee9b782eb5e276650e233e621cf9b8494a44f61708d1822a260a378316",
+      "bytes": 380
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "15dd1d8a7461b8f3293e88a6d0ac233ce1c652865a2b1bae39bf738d17a1d784",
+      "bytes": 537
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher.xml",
+      "sha256": "ba2c733ba353c25c08498be232ae24001588ca2724516474700f4aae5c884a33",
+      "bytes": 418
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/Store.java",
+      "sha256": "b6a16dca1ce463ba11346508d9620702d992764ad90ecfad3e2ada80dc3fe767",
+      "bytes": 8102
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/MainActivity.java",
+      "sha256": "60d186ac2c882b1f173c23a08de3d75310d5b9cd736d8df332f5c660bd929c1c",
+      "bytes": 26705
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/RestoreReceiver.java",
+      "sha256": "62429389b1584aedced43a3d6e75aed85f8e3945ecda7d227dc69427026af870",
+      "bytes": 209
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/Rules.java",
+      "sha256": "5d36ebb825bd520e0ece2da0f9a7ecb2a84d283efe575174bdaa78044f6eafa3",
+      "bytes": 1193
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/Pace.java",
+      "sha256": "e3847caa14cb44dea791edbef089939cd710095c4afc4aa886b68faa2e72b970",
+      "bytes": 1006
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/DispatchReceiver.java",
+      "sha256": "63d7a49de300fe3094b5a2c1a17b94dd88d71e0885d37c1529db26589cdbbc25",
+      "bytes": 2940
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/Preferences.java",
+      "sha256": "353798cc0bc2a727c51ce563639247b31ba9a007316e5fa98dbae06270bb91b2",
+      "bytes": 803
+    },
+    {
+      "path": "app/src/main/java/com/geo/smsautomation/SentReceiver.java",
+      "sha256": "91d244c616a1569dfecb1fd99cd07bf177952719867d8dbd8cbdfa22ca668b21",
+      "bytes": 332
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "3b49b4b0d8a64222d8aa132eae1f6ddf396ad336b18241008fa4ca557b7143f2",
+      "bytes": 1605
+    },
+    {
+      "path": "tests/RulesTest.java",
+      "sha256": "76466b338f51c086290e79cbae863ce8b88645340fe4338ca15ad7b3c9362c03",
+      "bytes": 895
+    },
+    {
+      "path": "tests/PaceTest.java",
+      "sha256": "df685f38858e0c1eea0a2da61cfd97c9d4c43b701cdd3ae775f425f1394f5c66",
+      "bytes": 928
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+      "bytes": 76
+    },
+    {
+      "path": "README.md",
+      "sha256": "62d3680f46bd439f0e58ec05fd6a5a16b567ea0e794bf19fd29aa5ee657585f1",
+      "bytes": 6796
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "c317f90268bf71fc2171d32a6593d956a8dfac46ca535b3d8fa4a01ccffbf6cd",
+      "bytes": 277
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "97ab2f0d30478a4c78a8b28d7f9a702156fc9b6a2d0ade0d5bf57960e6239a09",
+      "bytes": 49
+    }
+  ]
+}

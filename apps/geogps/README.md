@@ -1,7 +1,2 @@
-# Geo GPS — v1.3.0
-
-Developer: **Geovanne Navalta** · https://geovannenavalta.com/
-
-Documentation only; location tracking, authentication and private endpoint integration excluded.
-
-Preserved files: 0. Original source bytes are unchanged. This is a curated portfolio sample, not a certified installable Android project. No APK, signing keys, personal data, private integrations or unverified binary assets are included. Android SDK/device tests were not available. See the collection validation report.
+Geo GPS Android 1.3.0
+Build in Android Studio. Each phone MUST use its own token issued by gps-devices.php add. Existing owner token still works. Public sharing requires consent and explicit Start; Stop is independent. Never share tokens. QR payload geogps:v1:TOKEN or paste token manually.

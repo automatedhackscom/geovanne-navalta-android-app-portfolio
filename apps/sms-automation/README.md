@@ -1,7 +1,33 @@
-# Geo SMS Automation — v1.1.0
+# Geo SMS Automation v1.1.0
+Native Android Studio source project. Java 17, AGP 8.7.3, Gradle 8.9, Android SDK 35, Android 8.0+ (API 26). No remote server, analytics or Internet permission. SMS uses your device's default SMS SIM.
 
-Developer: **Geovanne Navalta** · https://geovannenavalta.com/
+## Open and build on Windows
+1. Extract the ZIP to `D:\AndroidProjects\GeoSMSAutomation` (or a folder of your choice).
+2. In Android Studio select **File > Open** and select the folder containing `settings.gradle`.
+3. Use JDK 17 (Android Studio embedded JDK is normally suitable if 17 or compatible). Install Android SDK Platform 35 using SDK Manager.
+4. In Settings > Build, Execution, Deployment > Build Tools > Gradle select Gradle 8.9. The provided wrapper properties specify Gradle 8.9, but the official wrapper JAR and launchers are not bundled: if Studio cannot sync using the properties, choose a local Gradle 8.9 distribution. Download it from https://gradle.org/releases/ and extract it. With a local distribution, you may generate standard wrapper files using `gradle wrapper --gradle-version 8.9 --distribution-type bin` in the project root.
+5. Sync, then Build > Build Bundle(s) / APK(s) > Build APK(s), or run on a real Android phone. The debug APK normally appears at `app/build/outputs/apk/debug/app-debug.apk`.
+6. Grant SMS permission and, for the contact picker, Contacts permission. In the app select Exact alarms to grant Alarms & reminders access on Android 12+ when needed. Some installers/device policies restrict SMS permissions; this project does not bypass those restrictions.
 
-Presentation style sample only; contact access, recipient samples and SMS sending excluded.
+## Sending and scheduling
+- Choose contacts individually or import a UTF-8 TXT file from the Android document picker (one number per line; commas and semicolons also accepted). The sample contains fictional US numbers for format illustration only; don't send to these numbers.
+- The editable list is deduplicated. Philippine mobile numbers 09xxxxxxxxx and 639xxxxxxxxx are normalized to +639xxxxxxxxx. Other numbers should use international +country-code format. Short codes and USSD strings are rejected.
+- Type a message (max 3 SMS segments), choose a future date/time or Send now, then Review & authorize. Review every number and confirm recipient permission and carrier costs. A batch can have 1–25 recipients. The app allows multiple authorized batches, no lifetime cap. Default pacing remains 60 seconds, one recipient per minute, 20 per rolling hour and 50 per rolling 24 hours. Configure rate lets you choose a 15–3600 second minimum gap, 1–4 recipients per rolling minute, 1–20 per rolling hour, 1–50 per rolling 24 hours, and 1–25 recipients per new batch. The outer ceilings are retained; all windows apply together, and rates count recipient attempts, not multipart SMS segments. Existing batches retain their recipients; new batch size settings apply to new authorizations. These are local safeguards, not promises of carrier throughput. TXT import size is 256 KiB. Remove invalid numbers or excess recipients before authorization.
+- The selected time is the earliest batch start, not a guarantee that every recipient receives their SMS then. Queue order is due time then ID. Alarms use RTC_WAKEUP with exact-and-allow-while-idle when authorized; otherwise inexact-and-allow-while-idle. Each alarm sends at most one recipient. Android Doze can substantially delay successive alarms. No continuous foreground service, no battery-optimization bypass, and no background screen wake.
+- Queue and callback history persist in app-private SQLite. The boot receiver re-arms after normal boot (after first unlock), package replacement, time changes and exact-alarm grant. Opening the app also re-arms. Force-stop, power-off, permission revocation, OEM battery restrictions, missing default SIM, or network conditions can delay/prevent operation. The app cannot send when the phone is powered off. A revoked exact-alarm permission may cancel pending alarms until app reopening or another restore event.
+- SENT means successful Android SMS sent callbacks for every segment, not recipient delivery proof. FAILED means callback or submission error; UNKNOWN means callbacks did not complete in 15 minutes (late callbacks can resolve it). Claimed messages are never automatically retried to avoid duplicate sends after ambiguous failures. Use manual review before resending. The app does not read inbound SMS or detect STOP replies automatically. Record withdrawn consent through Manage blocked numbers; that cancels pending messages to that number. Cancel queued messages from each batch's detail screen. Already submitted messages cannot be recalled.
+- Only use with recipients who have agreed to receive your messages. Do not use for unsolicited messaging. Carrier charges and terms apply. Google Play restricts SMS permissions; this is a sideload/development project, not a verified Play Store eligible app. No data is sent to any server by the app, but Android/carrier process SMS normally. Data is kept until clearing app data/uninstall; recent 100 batches shown in UI.
 
-Preserved files: 1. Original source bytes are unchanged. This is a curated portfolio sample, not a certified installable Android project. No APK, signing keys, personal data, private integrations or unverified binary assets are included. Android SDK/device tests were not available. See the collection validation report.
+## Changes in v1.1.0
+- Native press ripple, pressed color, scale animation, haptic feedback, launch transition, accessible status label, and import progress feedback. Haptic/scale preferences can be changed in the settings; Android system accessibility and vibration settings still apply. Contact and TXT reads execute off the UI thread. Batch history is rebuilt only when its contents change, and not during a press.
+- Sending preferences are stored in app-private SharedPreferences; the same rate calculation drives the scheduler and dispatch eligibility. Changes apply to existing queued messages immediately. Pause/resume persists after reboot; already submitted SMS cannot be recalled. The next queue check is an estimate, which can also be a callback-expiry check, not a delivery guarantee. Android may delay alarms, especially with the screen off.
+- Version code 2; application ID and database schema unchanged. Install the update with the same signing key to preserve existing data. Do not uninstall the previous app if you need its queue/history.
+
+## Validation status
+`RulesTest.java` can run independently with Java 17:
+```
+javac -d test-out app/src/main/java/com/geo/smsautomation/Rules.java app/src/main/java/com/geo/smsautomation/Pace.java tests/RulesTest.java tests/PaceTest.java
+java -cp test-out com.geo.smsautomation.RulesTest
+java -cp test-out com.geo.smsautomation.PaceTest
+```
+The ZIP, XML and pure Java rules were checked in the generation environment. Full Gradle build, SDK linking, phone permissions, modem callbacks and real SMS/background behavior require device testing. Test with your own consenting test number first, including screen locked, airplane mode, restart, cancellation and multipart messages. No real SMS were sent during generation.

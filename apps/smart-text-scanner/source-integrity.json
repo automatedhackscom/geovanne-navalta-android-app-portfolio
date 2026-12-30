@@ -1,0 +1,213 @@
+{
+  "id": "smart-text-scanner",
+  "title": "Geo Smart Text Scanner",
+  "version": "1.1.0",
+  "original_archive": "Geo_Smart_Text_Scanner_v1.1.0.zip",
+  "file_count": 40,
+  "removed": [
+    "validation/sample.docx"
+  ],
+  "changed": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "72bdf2de783c1364308bfdaa90ca0e51a9f151d339ac2b54f40f4685d1f3797d",
+      "bytes": 78
+    },
+    {
+      "path": "README.md",
+      "sha256": "0e7f2f351c6795e4ab9b28c1b9cfc31d08f1c627506d01f2ad0a2e26eecd2e44",
+      "bytes": 6048
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "02e37acbee2c2f9c032965b408c9e2f7dd39aee975206e3f5eedb96b0e2c3404",
+      "bytes": 1219
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "3d096da88ad3cf14af8222cc9fcfbbfb0f7d3b521cd7ec1df0b747c2cc009c6a",
+      "bytes": 913
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/AndroidExport.java",
+      "sha256": "9f235128e447be72d74b525927ebd9a29353979ac73b676f55b6f2218aea4064",
+      "bytes": 2238
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/CornerView.java",
+      "sha256": "d38915e1067bd2abb37cc7d8faa22c0051f56b81b09c8272fc2c04a24a78260c",
+      "bytes": 2420
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/DocumentGeometry.java",
+      "sha256": "c80416a1f3bd02d4689ef87d9d85875d5bad95a86b6ad626bf4f6f88c0252839",
+      "bytes": 3685
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/EditorHistory.java",
+      "sha256": "97efa7cddd5764dd17881389138283bbf50c192cafaea713df1b49262e5a5c44",
+      "bytes": 956
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/ExportFormats.java",
+      "sha256": "89f51c484ea64a1225f3b49026505b87e2c8d20879dd57de66bbc9b6c3844029",
+      "bytes": 3423
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/MainActivity.java",
+      "sha256": "c93e51a3fd37e2cbf4173bf0c94e1c9da0c67beffd00d3ea112e69379e77da00",
+      "bytes": 49782
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/QuadDetector.java",
+      "sha256": "c9927198e9b60d3c166d1b9895d0c89373cad3a60c90b4f279770b085e749fde",
+      "bytes": 2419
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/ScanLogic.java",
+      "sha256": "c75dd3f804208bc12a3210394f6445e44c03bc13d29a81045b1bcf59f8336416",
+      "bytes": 3317
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/ScanOverlay.java",
+      "sha256": "f952304c402ff3fe520272e692c95162a3fc65adf99ada9fbb7487f37407171b",
+      "bytes": 1456
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/SessionStore.java",
+      "sha256": "65ed0df3f0620b69fd41fd8e0e71f716fbb59f3169e3c046ca73480f37a4d974",
+      "bytes": 3201
+    },
+    {
+      "path": "app/src/main/java/com/geo/smarttextscanner/TextMerger.java",
+      "sha256": "5c9f45b73107781069388852b1b0129eb5f2bedad372efd5d428fa627b96cd4c",
+      "bytes": 2030
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_app.xml",
+      "sha256": "1ff5f599fbf9147c50b46bf8c152bf4d7874dab6c81e570e5c385f7f16457785",
+      "bytes": 400
+    },
+    {
+      "path": "app/src/main/res/layout/activity_main.xml",
+      "sha256": "8b7a1cb1d978ffcc8edd8e5df8992e7f3d5b6641e444c189c44e3023d95f8867",
+      "bytes": 7573
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "sha256": "cf3b64902b16db8606a8e81e5865b57712ee8bf883159eeff19b14067a9cbcae",
+      "bytes": 484
+    },
+    {
+      "path": "app/src/test/java/com/geo/smarttextscanner/AdvancedLogicTest.java",
+      "sha256": "0389dc2bb4d1256f803c5a1f31576a14b370526afb9aa1bcc9b4d69d2af4ffb5",
+      "bytes": 1215
+    },
+    {
+      "path": "app/src/test/java/com/geo/smarttextscanner/TextMergerTest.java",
+      "sha256": "db5456fc0ae8892c13302ff6f9dcb924767747f4fe78b6411f5af1b960b94c7e",
+      "bytes": 504
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "b4ef5ca06830eaf6c7f4e69c0c4a9f5e20a1736f19b8a664da487da905653f9d",
+      "bytes": 69
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "sha256": "2df220012b9cb33a40a2a1b4ac4a4d4bdd87e60ac5698bd52c477a695aee0380",
+      "bytes": 987
+    },
+    {
+      "path": "docs/DEVICE_TEST_CHECKLIST.md",
+      "sha256": "764b275fd64d8ac48bf7e59559cbfed0ab1bb2b3b8d52ec56b8bf54262d815fe",
+      "bytes": 3751
+    },
+    {
+      "path": "docs/FEATURE_MATRIX.md",
+      "sha256": "b2c64e928396eb915171133c2a5cfb0813db4db47be6e21d162481041f58783c",
+      "bytes": 7391
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046",
+      "bytes": 43583
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "ff27f2701f204c648a4322fcc1cbd1126764f9538d59c06532d014eaf7ff2b08",
+      "bytes": 251
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "9f6b6e3789e842d6fa57cd364d5e407a19a41bef42224e33192770f6ace3f368",
+      "bytes": 54
+    },
+    {
+      "path": "gradlew",
+      "sha256": "c07475b363508dbe7cf7d1ded1b31f6d44bb97d98d069a455ab862b1fb9b25f0",
+      "bytes": 8763
+    },
+    {
+      "path": "gradlew.bat",
+      "sha256": "57931b17dd228e5c24dac90e815d0bf82477e831a4618dfab4136f5446b42a9f",
+      "bytes": 2966
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "7713a1f4f76279722921c1999eb69195435602466322bbac8555aecf67129438",
+      "bytes": 221
+    },
+    {
+      "path": "validation/HostRegression.java",
+      "sha256": "249b96190c732fcaa7e7af457d49e9dc9d2fe937a17513c4fe3ac593ee70a0c2",
+      "bytes": 2895
+    },
+    {
+      "path": "validation/PureRegression.java",
+      "sha256": "23b6907b8c05ba6bdebf88567535ab2ad2ce7292f3ddf74fb2cc8f4d4ed60c55",
+      "bytes": 6127
+    },
+    {
+      "path": "validation/gradle-build.log",
+      "sha256": "ff1a9d854c5ba83396fb6af3bf036bcf3b2292f3dbae068db49c3bb3fec5651e",
+      "bytes": 2167
+    },
+    {
+      "path": "validation/gradle-status.txt",
+      "sha256": "71092db32e11165b4a546157dd52fe1b2faf0363490cb7fddbb886ba277bc15d",
+      "bytes": 28
+    },
+    {
+      "path": "validation/host-tests.log",
+      "sha256": "2c1db7d7f33620682cf272beae13fe96b909b2b17510de82d769c3bd54b44cb9",
+      "bytes": 1659
+    },
+    {
+      "path": "validation/sample.csv",
+      "sha256": "a5337abaa45b5d3717291abc7fb3424a81c7e3a0941088f5a5fce284a882aec7",
+      "bytes": 72
+    },
+    {
+      "path": "validation/sample.json",
+      "sha256": "f462397114bf13fc7dc6b8d3447825087e03238b908f5fa820869c4051e680b3",
+      "bytes": 57
+    },
+    {
+      "path": "validation/static-validation.log",
+      "sha256": "c41ba426f5bc616b6935a250cfc61d2b1b6e6292bd7fc650d0cac2e19de7a54c",
+      "bytes": 1028
+    },
+    {
+      "path": "validation/static_validate.py",
+      "sha256": "5a0c7008d8ffd9a0882d6814ecbf78f80e934b3ebd152fa77e71f8bcb27074a3",
+      "bytes": 3053
+    },
+    {
+      "path": "validation/validation-report.json",
+      "sha256": "312218c19f971d6c6d58641718ec3659fbe46b9f4df60ae44b72d699b8f2412d",
+      "bytes": 1043
+    }
+  ]
+}
